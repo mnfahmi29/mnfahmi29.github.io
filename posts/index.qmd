@@ -1,0 +1,26 @@
+---
+title: "Writing"
+description: "Occasional notes on medicine, research, data, and the occasional conference."
+listing:
+  id: posts-list
+  contents: "*/index.qmd"
+  sort: "date desc"
+  date-format: "D MMM YYYY"
+  template: ../_templates/entries-dated.ejs
+  feed:
+    title: "Muhammad Nur Fahmi: Writing"
+    description: "Notes on medicine, research and data."
+    items: 20
+---
+
+<!--
+  HOW TO WRITE A POST
+  1. Copy posts/_template/ to posts/YYYY-MM-short-title/
+  2. Edit index.qmd. Set `draft: true` while you're still working on it.
+  3. Commit and push. The post, the homepage and the RSS feed update themselves.
+-->
+
+Occasional notes on medicine, research, data, and education. No schedule; I write when I have something worth saying. Subscribe via [RSS](index.xml).
+
+::: {#posts-list}
+:::

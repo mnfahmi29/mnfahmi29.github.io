@@ -1,0 +1,38 @@
+---
+title: "Evaluating AI health answers"
+description: "Structured clinical review of AI-generated medical content for accuracy, safety, omissions and honest uncertainty, for Google Health and YouTube Health projects."
+group: research
+order: 3
+featured: true
+status: "Ongoing"
+role: "Medical evaluator, Medcase Health"
+years: "2021; 2025 – "
+---
+
+<!-- TODO(you): check your contract/NDA before adding any specifics. Keep this page general. -->
+
+::: {.facts}
+Role
+: Medical evaluator (remote)
+
+Organisation
+: Medcase Health, on Google Health and YouTube Health projects
+
+Period
+: Aug–Dec 2021; Nov 2025 – present
+:::
+
+## What the work involves
+
+I review AI-generated medical answers the way a careful senior colleague might review a junior doctor's note. The questions are simple to state and hard to answer consistently:
+
+- **Is it correct?** Does it match current clinical consensus and guidelines?
+- **Is it safe?** Could someone be harmed by following it?
+- **What's missing?** A harmful omission (a red-flag symptom not mentioned, a "see a doctor if…" left out) can matter more than a factual error.
+- **Is the confidence earned?** Does the answer sound more certain than the evidence allows?
+
+I also assess the quality and provenance of health information on Google and YouTube: who is behind it, and whether it should be trusted.
+
+## What I've learned
+
+The most dangerous answers are rarely the obviously wrong ones. They're fluent, mostly right, and missing one thing. Building evaluation rubrics that reliably catch *omissions* and *miscalibrated certainty* is, I think, one of the most important open problems in medical AI. It's the thread that connects this work to my research. I wrote a little more about it [here](../../posts/2026-10-what-ai-answers-leave-out/index.qmd).

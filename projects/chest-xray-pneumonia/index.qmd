@@ -1,0 +1,32 @@
+---
+title: "Pneumonia on chest X-rays"
+description: "My undergraduate thesis on COVID-19 pneumonia severity (Brixia score) and age, and a deep learning study of pneumonia classification that was a finalist at INAMSC 2021."
+group: research
+order: 5
+status: "Completed"
+role: "Student researcher"
+years: "2021 – 2022"
+---
+
+::: {.facts}
+Role
+: Student researcher
+
+Institution
+: Faculty of Medicine, Public Health and Nursing, UGM; Dr. Sardjito General Hospital
+
+Outputs
+: Undergraduate thesis (2022) · INAMSC 2021 finalist paper
+:::
+
+## Brixia score and age in COVID-19
+
+For my undergraduate thesis I looked at whether the severity of lung involvement on chest X-ray, measured with the **Brixia score**, was associated with age in COVID-19 patients at Dr. Sardjito General Hospital. The Brixia score divides the lungs into six zones and grades each from 0 to 3, giving a simple, reproducible severity measure.
+
+*Original title:* Hubungan antara tingkat keparahan tampakan pneumonia pada chest X-ray dan usia pada pasien COVID-19 RSUP Dr. Sardjito ditinjau menggunakan Brixia score.
+
+<!-- TODO(you): add the main finding in one or two sentences, and a link to the repository copy if there is one. -->
+
+## Deep learning for pneumonia classification
+
+A related project evaluated deep learning models for classifying pneumonia on chest X-rays. It was a research paper finalist at the **Indonesia International (Bio)Medical Students' Congress (INAMSC) 2021**. It was my first real encounter with the gap between a model's accuracy on a curated dataset and what would be needed in a real clinic.

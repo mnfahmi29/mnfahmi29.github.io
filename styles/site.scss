@@ -1,0 +1,338 @@
+/*-- scss:defaults --*/
+
+// ---------------------------------------------------------------
+// Palette — one accent, one quiet secondary, lots of white.
+// Change $accent to re-colour the whole site.
+// Contrast on #FFFFFF: ink 16.1:1, accent 8.6:1, muted 5.9:1
+// ---------------------------------------------------------------
+$white:        #FFFFFF;
+$ink:          #1B1F24;   // body text
+$muted:        #59626E;   // dates, metadata, captions
+$accent:       #1C4F8A;   // links, small highlights (clinical blue)
+$accent-soft:  #EEF3F9;   // very light tint for tags / hover
+$rule:         #E4E7EB;   // hairlines
+
+$body-bg:      $white;
+$body-color:   $ink;
+$link-color:   $accent;
+$link-hover-color: darken($accent, 12%);
+$primary:      $accent;
+$secondary:    $muted;
+$border-color: $rule;
+$text-muted:   $muted;
+
+$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace:  "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$headings-font-weight: 600;
+$headings-color: $ink;
+$headings-margin-bottom: 0.6rem;
+
+$navbar-bg: $white;
+$navbar-fg: $ink;
+$navbar-hl: $accent;
+$footer-bg: $white;
+$footer-fg: $muted;
+
+$code-color: $ink;
+$code-bg: #F5F7F9;
+
+$link-decoration: none;
+
+/*-- scss:rules --*/
+
+// ---------- base ----------
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
+}
+
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+main a:not(.btn):not(.no-underline):hover,
+main a:not(.btn):not(.no-underline):focus-visible { text-decoration: underline; }
+a:focus-visible { outline: 2px solid $accent; outline-offset: 2px; border-radius: 2px; }
+
+h1, .h1 { font-size: 1.85rem; letter-spacing: -0.012em; line-height: 1.25; }
+h2, .h2 { font-size: 1.25rem; letter-spacing: -0.005em; margin-top: 2.6rem; }
+h3, .h3 { font-size: 1.05rem; margin-top: 1.8rem; }
+h2.anchored, h3.anchored { scroll-margin-top: 5rem; }
+
+p, li { hyphens: manual; }
+strong { font-weight: 600; }
+hr { border-color: $rule; opacity: 1; margin: 2.5rem 0; }
+
+::selection { background: $accent-soft; }
+
+// ---------- navbar: compact, quiet ----------
+.navbar {
+  border-bottom: 1px solid $rule;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+  box-shadow: none !important;
+}
+.navbar-brand .navbar-title, .navbar-title {
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: -0.005em;
+  color: $ink !important;
+}
+.navbar-nav .nav-link {
+  font-size: 0.9rem;
+  color: $muted !important;
+  padding-left: 0.55rem !important;
+  padding-right: 0.55rem !important;
+}
+.navbar-nav .nav-link:hover { color: $ink !important; }
+.navbar-nav .nav-link.active { color: $ink !important; font-weight: 500; }
+.navbar-toggler { border: none; padding: 0.25rem; }
+.navbar-toggler:focus { box-shadow: none; outline: 2px solid $accent; }
+
+// ---------- title block ----------
+#title-block-header { margin-bottom: 1.75rem; }
+.quarto-title .title { font-size: 1.85rem; }
+.quarto-title p.subtitle,
+.quarto-title .description {
+  color: $muted; font-size: 1.05rem; margin-top: 0.4rem;
+}
+.quarto-title-meta-heading { font-family: $font-family-monospace; font-size: 0.7rem !important; letter-spacing: 0.06em; text-transform: uppercase; color: $muted; }
+.quarto-title-meta-contents { font-size: 0.9rem; }
+.quarto-categories .quarto-category {
+  border: none; background: $accent-soft; color: $accent;
+  font-size: 0.72rem; text-transform: none; letter-spacing: 0; border-radius: 3px;
+}
+
+// ---------- footer ----------
+.nav-footer {
+  border-top: 1px solid $rule;
+  font-size: 0.82rem;
+  color: $muted;
+  padding: 1.4rem 0;
+}
+.nav-footer a { color: $muted; }
+.nav-footer a:hover { color: $accent; }
+
+// ---------- small reusable pieces ----------
+
+// Mono uppercase label used for section headings on the homepage
+.label {
+  font-family: $font-family-monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $muted;
+}
+.muted { color: $muted; }
+.small { font-size: 0.88rem; }
+
+// "Example — replace me" tag shown on placeholder entries
+.placeholder-tag {
+  display: inline-block;
+  font-family: $font-family-monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8A4B00;
+  border: 1px dashed #D9B98E;
+  border-radius: 3px;
+  padding: 0 0.35rem;
+  margin-left: 0.35rem;
+  vertical-align: 0.12em;
+  white-space: nowrap;
+}
+
+// Callout used in source to flag things to replace
+.todo-note {
+  border-left: 3px solid #D9B98E;
+  padding: 0.5rem 0.9rem;
+  color: #6B4A1F;
+  font-size: 0.88rem;
+  margin: 1.2rem 0;
+  background: #FFFFFF;
+}
+
+// ---------- homepage ----------
+.home-intro {
+  display: grid;
+  grid-template-columns: 1fr 132px;
+  gap: 2.25rem;
+  align-items: start;
+  margin: 1.5rem 0 0.5rem;
+}
+.home-intro h1 {
+  font-size: 2rem;
+  margin: 0 0 0.25rem;
+}
+.home-intro .role {
+  color: $muted;
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+.home-intro .lede p { font-size: 1.06rem; }
+.portrait {
+  width: 132px; height: 132px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: $accent-soft;
+  display: block;
+}
+.inline-links {
+  display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem;
+  padding: 0; margin: 1rem 0 0; list-style: none;
+  font-size: 0.92rem;
+}
+.inline-links li { margin: 0; }
+
+// Two-column "label | content" sections
+.section-row {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 1.5rem;
+  padding: 1.6rem 0;
+  border-top: 1px solid $rule;
+}
+.section-row:first-of-type { margin-top: 2.25rem; }
+.section-row > .label { padding-top: 0.28rem; }
+.section-row > .label p { margin: 0; }
+.section-row > .row-body { min-width: 0; }
+.section-row > .row-body > *:last-child { margin-bottom: 0; }
+.section-row .row-body ul { padding-left: 1.1rem; }
+.section-row .row-body li { margin-bottom: 0.3rem; }
+.section-row .more {
+  display: inline-block; margin-top: 0.6rem; font-size: 0.9rem;
+}
+
+// Simple timeline (background / CV)
+.timeline { list-style: none; padding: 0 !important; margin: 0; }
+.timeline li {
+  display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem;
+  margin-bottom: 0.65rem !important;
+}
+.timeline .when { color: $muted; font-size: 0.88rem; font-variant-numeric: tabular-nums; padding-top: 0.08rem; }
+.timeline .what { line-height: 1.5; }
+.timeline .where { color: $muted; display: block; font-size: 0.92rem; }
+
+// ---------- listings (custom templates in _templates/) ----------
+.entry-list { list-style: none; padding: 0 !important; margin: 0; }
+.entry-list > li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid $rule;
+  margin: 0 !important;
+}
+.entry-list > li:first-child { padding-top: 0.2rem; }
+.entry-list > li:last-child { border-bottom: none; }
+.entry-list .entry-title, .project-list .entry-title { font-weight: 500; color: $ink; }
+.entry-list a.entry-title:hover, .project-list a.entry-title:hover { color: $accent; }
+.entry-list .entry-meta { color: $muted; font-size: 0.86rem; margin-top: 0.1rem; }
+.entry-list .entry-desc, .project-list .entry-desc { font-size: 0.95rem; margin: 0.25rem 0 0; color: lighten($ink, 12%); }
+.entry-list .entry-links { font-size: 0.86rem; margin-top: 0.25rem; }
+.entry-list .entry-links a { margin-right: 0.9rem; }
+
+// compact variant: date in a left column
+.entry-list.dated > li {
+  display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem;
+}
+.entry-list.dated .entry-date {
+  color: $muted; font-size: 0.86rem; font-variant-numeric: tabular-nums; padding-top: 0.12rem;
+}
+.entry-list.dated.tight > li { padding: 0.45rem 0; border-bottom: none; }
+
+// project cards — kept deliberately flat
+.project-list { list-style: none; padding: 0 !important; margin: 0; }
+.project-list > li {
+  display: grid;
+  grid-template-columns: 1fr 150px;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid $rule;
+  margin: 0 !important;
+}
+.project-list > li:last-child { border-bottom: none; }
+.project-list > li.no-image { grid-template-columns: 1fr; }
+.project-list .thumb {
+  width: 150px; height: 100px; object-fit: contain; border-radius: 4px;
+  border: 1px solid $rule; background: #fff;
+}
+.project-list .status {
+  font-family: $font-family-monospace; font-size: 0.68rem; letter-spacing: 0.05em;
+  text-transform: uppercase; color: $accent; margin-left: 0.4rem; vertical-align: 0.1em;
+}
+
+.listing-heading { margin-top: 2.5rem; }
+
+// ---------- publications ----------
+.pub-year {
+  font-family: $font-family-monospace;
+  font-size: 0.78rem;
+  color: $muted;
+  letter-spacing: 0.04em;
+  margin: 2rem 0 0.4rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid $rule;
+}
+.pub-list { list-style: none; padding: 0 !important; margin: 0; }
+.pub-list > li { margin: 0 0 1.1rem !important; line-height: 1.5; }
+.pub-list .pub-title { font-weight: 500; color: $ink; display: block; }
+.pub-list .pub-authors { font-size: 0.92rem; display: block; color: lighten($ink, 10%); }
+.pub-list .pub-authors .me { font-weight: 600; color: $ink; }
+.pub-list .pub-venue { font-size: 0.9rem; color: $muted; display: block; }
+.pub-list .pub-venue em { font-style: italic; }
+.pub-list .pub-links { font-size: 0.84rem; display: block; margin-top: 0.15rem; }
+.pub-list .pub-links a {
+  margin-right: 0.85rem;
+  font-family: $font-family-monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+.pub-type {
+  font-family: $font-family-monospace; font-size: 0.66rem; letter-spacing: 0.05em;
+  text-transform: uppercase; color: $muted; margin-left: 0.35rem;
+}
+
+// ---------- long-form content ----------
+.quarto-figure figcaption, figcaption {
+  color: $muted; font-size: 0.86rem; margin-top: 0.4rem;
+}
+img.bordered, .bordered img { border: 1px solid $rule; border-radius: 4px; }
+blockquote {
+  border-left: 2px solid $rule; color: lighten($ink, 15%);
+  padding-left: 1rem; margin-left: 0; font-size: 1rem;
+}
+table { font-size: 0.9rem; }
+.table > :not(caption) > * > * { padding: 0.45rem 0.6rem; }
+.table thead th { font-weight: 500; color: $muted; border-bottom-color: $ink !important; }
+
+// key-value facts block on project pages
+.facts {
+  font-size: 0.93rem; margin: 0.5rem 0 2rem; padding: 1rem 0;
+  border-top: 1px solid $rule; border-bottom: 1px solid $rule;
+}
+.facts dl { display: grid; grid-template-columns: 8rem 1fr; gap: 0.35rem 1rem; margin: 0; }
+.facts dt { font-weight: 400; color: $muted; }
+.facts dd { margin: 0; }
+.facts dd p { margin: 0; }
+
+// ---------- responsive ----------
+@media (max-width: 767.98px) {
+  html { font-size: 16px; }
+  .home-intro { grid-template-columns: 1fr; gap: 1.25rem; }
+  .home-intro .portrait-wrap { order: -1; }
+  .portrait { width: 96px; height: 96px; }
+  .section-row { grid-template-columns: 1fr; gap: 0.5rem; padding: 1.3rem 0; }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+  .entry-list.dated > li { grid-template-columns: 1fr; gap: 0; }
+  .project-list > li { grid-template-columns: 1fr; }
+  .project-list > li.has-image > a { display: none; }
+  .facts dl { grid-template-columns: 1fr; gap: 0 0; }
+  .facts dd { margin-bottom: 0.5rem; }
+  h1, .h1, .quarto-title .title { font-size: 1.6rem; }
+  .navbar-collapse .navbar-nav { padding: 0.5rem 0; }
+}
+
+@media print {
+  .navbar, .nav-footer { display: none !important; }
+  a { color: $ink; }
+}

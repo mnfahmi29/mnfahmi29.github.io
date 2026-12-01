@@ -1,0 +1,14 @@
+---
+title: "Talk title"
+description: "One or two sentences about the talk."
+date: 2027-03-01
+kind: "Conference talk"      # Conference talk | Invited talk | Lecture | Workshop | Poster
+event: "Event name"
+location: "City, Country"
+slides: slides.pdf           # file in this folder, or a URL; delete if none
+# video: https://...
+---
+
+## Abstract
+
+## Materials

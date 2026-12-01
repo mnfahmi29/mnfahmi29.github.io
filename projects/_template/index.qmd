@@ -1,0 +1,43 @@
+---
+# Copy this folder to projects/<short-name>/ and edit.
+# Folders starting with "_" are ignored, so this template never appears on the site.
+title: "Project title"
+description: "One or two sentences: what it is and why it matters."
+group: research          # research | community
+order: 99                # lower numbers appear first
+featured: false          # true = show on the homepage (keep it to ~3)
+status: "Ongoing"        # e.g. Ongoing, Completed, Planned 2027
+role: "Your role"
+years: "2026 – "
+image: thumb.png         # optional thumbnail in this folder
+---
+
+::: {.facts}
+Role
+: Your role
+
+Collaborators
+: Names, institutions
+
+Funding
+: Grant name (if any)
+
+Links
+: [Code](https://github.com/...) · [Paper](https://doi.org/...)
+:::
+
+## Background
+
+Why this question matters, in plain language.
+
+## What we did
+
+Methods, briefly. Add figures with:
+
+![Caption text.](figure.png){fig-alt="Describe the figure for screen readers"}
+
+## What we found
+
+Results, with appropriate caveats.
+
+## What's next

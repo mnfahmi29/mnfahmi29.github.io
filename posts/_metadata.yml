@@ -1,0 +1,6 @@
+# Defaults applied to every post
+author: "Muhammad Nur Fahmi"
+date-format: "D MMMM YYYY"
+title-block-style: default
+image: /assets/images/og-image.png   # social preview if a post has no image of its own
+citation: false

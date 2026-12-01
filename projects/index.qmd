@@ -1,0 +1,37 @@
+---
+title: "Projects"
+description: "Research projects, tools, and community work, each with its own page."
+listing:
+  - id: research
+    contents: "*/index.qmd"
+    include:
+      group: research
+    sort: "order"
+    template: ../_templates/projects.ejs
+  - id: community
+    contents: "*/index.qmd"
+    include:
+      group: community
+    sort: "order"
+    template: ../_templates/projects.ejs
+---
+
+<!--
+  HOW TO ADD A PROJECT
+  1. Copy the folder  projects/_template/  to  projects/your-project-name/
+  2. Edit index.qmd inside it (title, description, group, order, status...).
+  3. Put images in the same folder and point `image:` at one for the thumbnail.
+  It appears here (and on the homepage if `featured: true`) automatically.
+-->
+
+Things I've built, studied, or helped organise. Research projects first; community work below.
+
+## Research {.listing-heading}
+
+::: {#research}
+:::
+
+## Community & organising {.listing-heading}
+
+::: {#community}
+:::

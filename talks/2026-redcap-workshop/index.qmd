@@ -1,0 +1,21 @@
+---
+title: "From paper forms to analysis-ready data: REDCap for clinical researchers"
+description: "A hands-on workshop on designing eCRFs, validation rules, and exporting clean data into R."
+date: 2026-08-15
+kind: "Workshop"
+event: "Example: research methods workshop"
+location: "Yogyakarta"
+placeholder: true
+---
+
+<!-- TODO(you): EXAMPLE ENTRY showing how a workshop with materials looks. Replace or delete. -->
+
+A half-day, hands-on session for clinicians starting their first research project.
+
+**What we covered**
+
+1. Designing an electronic case report form that answers your research question (and nothing else).
+2. Field validation, branching logic, and data quality rules.
+3. Exporting to R and building a reproducible cleaning script.
+
+**Materials:** slides and an example project would go here, e.g. `slides: slides.pdf`.

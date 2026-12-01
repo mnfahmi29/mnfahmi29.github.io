@@ -1,0 +1,19 @@
+---
+title: "Five student runs, early-stopped"
+date: 2026-11-17
+description: "Nucleus counts are near-perfect; tissue-region agreement is the weak spot."
+---
+
+All five fold runs (seed 0) stopped early between epochs 14 and 26, about 2.5–3.9 hours each. Region loss weight λ = 0.25, no detach.
+
+| Fold | PQ | Detection F1 | Dice | Type acc. | Count ρ | Region match |
+|:--|--:|--:|--:|--:|--:|--:|
+| 0 | 0.760 | 0.859 | 0.904 | 0.917 | 0.988 | 0.818 |
+| 1 | 0.759 | 0.856 | 0.894 | 0.863 | 0.993 | 0.847 |
+| 2 | 0.783 | 0.874 | 0.907 | 0.897 | 0.993 | 0.854 |
+| 3 | 0.780 | 0.873 | 0.909 | 0.882 | 0.994 | 0.865 |
+| 4 | 0.768 | 0.858 | 0.893 | 0.896 | 0.989 | 0.844 |
+
+: Student vs teacher on held-out distillation slides.
+
+Counting nuclei per tile is essentially solved (ρ 0.988–0.994) and segmentation is decent (PQ 0.76–0.78). Region agreement (0.82–0.87) is where the student lags. Not surprising given the Gate 2 issue.

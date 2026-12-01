@@ -1,0 +1,3 @@
+<ul class="entry-list dated tight"><% /* Tight dated list for the homepage. */ %>
+<% for (const item of items) { %><li <%= metadataAttrs(item) %>><div class="entry-date"><%= item.date || '' %></div><div><a class="entry-title" href="<%- item.path %>"><%= item.title %></a><% if (item.event) { %><span class="muted"> — <%= item.event %></span><% } %></div></li>
+<% } %></ul>

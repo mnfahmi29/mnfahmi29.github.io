@@ -1,0 +1,25 @@
+---
+title: "Initiative Indonesia"
+description: "A student-led social movement for youth empowerment and education that I founded in 2020 and led as CEO until 2022."
+group: community
+order: 1
+role: "Founder & CEO"
+years: "Mar 2020 – Dec 2022"
+---
+
+<!-- TODO(you): add one photo (with permission from people in it), a number or two (volunteers, programmes, people reached), and a favourite moment. -->
+
+::: {.facts}
+Role
+: Founder & CEO
+
+Where
+: Sleman, Yogyakarta
+
+Links
+: [Instagram @initiative_id](https://www.instagram.com/initiative_id/)
+:::
+
+I started Initiative Indonesia in March 2020, right as the pandemic began, with a simple idea: students have time, energy and knowledge that younger people around them could use. We ran educational programmes, discussions and community initiatives led by students for students.
+
+As founder I spent most of my time on the unglamorous parts that keep a volunteer organisation alive: structure, recruiting and coordinating volunteers, and building workflows so the work didn't depend on any one person. Those skills have turned out to be surprisingly useful in research groups too.

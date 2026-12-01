@@ -1,0 +1,28 @@
+---
+title: "The model reads cellularity, not atypia"
+date: 2026-11-29
+description: "Error analysis across all four models, and the experiment report is written up."
+---
+
+Wrote up the full experiment report today (Indonesian, internal). The most useful section turned out to be the error analysis.
+
+Fusion misclassifies 22 of 96 slides: 13 false positives, 9 false negatives. Its malignancy score correlates with stroma fraction (ρ −0.62), "Other" region fraction (+0.59) and nuclei per tile (+0.46).
+
+| Group | Nuclei/tile | Stroma | Other |
+|:--|--:|--:|--:|
+| Benign, correct | 39 | 77% | 16% |
+| Benign, false positive | 76 | 34% | 37% |
+| Malignant, correct | 65 | 42% | 45% |
+| Malignant, false negative | 44 | 62% | 22% |
+
+: Median tissue composition by prediction group.
+
+False positives look like sarcomas (dense, little stroma); false negatives look benign. Twelve slides are wrong in *every* model, mostly cellular schwannomas and benign SFTs on one side, and sparse or stroma-rich sarcomas (dedifferentiated liposarcoma, fibroblastic osteosarcoma, malignant SFT) on the other. Those are recognised diagnostic pitfalls for humans too.
+
+Things to ask the pathologists:
+
+1. Five of six schwannomas from one series are wrong, while another series is mostly right. Histology, centre, or staining?
+2. Do the misclassified benign SFTs meet low-risk criteria?
+3. One "fibroma" has an unusual profile for a fibroma. Recheck the label and the slide region.
+
+Bright spots: neurofibroma 8/8, leiomyosarcoma 6/6, UPS 4/4, MPNST 4/4 with fusion. The deep model gets both adipocytic sarcomas right where fusion misses them, so texture information is being lost in fusion.

@@ -1,0 +1,93 @@
+# =============================================================
+#  Site configuration
+#  Most things you'll ever want to change live in this file.
+#  Lines marked  # TODO(you)  are personal details to check.
+# =============================================================
+
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+    - assets/fonts/
+    - robots.txt
+  render:
+    - "*.qmd"
+    - "!README.md"
+    - "!_*/"
+
+website:
+  title: "Muhammad Nur Fahmi"                       # TODO(you)
+  description: >-
+    Medical doctor working on clinical data, digital pathology and the
+    reliability of AI in medicine. Based in Yogyakarta, Indonesia.  # TODO(you)
+  site-url: "https://mnfahmi29.github.io"           # TODO(you): https://USERNAME.github.io
+  repo-url: "https://github.com/mnfahmi29/mnfahmi29.github.io"  # TODO(you)
+  favicon: assets/images/favicon.png
+  image: assets/images/og-image.png
+  page-navigation: false
+  back-to-top-navigation: false
+  bread-crumbs: false
+  search: false
+
+  open-graph:
+    locale: en_US
+    site-name: "Muhammad Nur Fahmi, MD"
+  twitter-card:
+    card-style: summary_large_image
+
+  navbar:
+    title: "M. N. Fahmi"
+    background: "#FFFFFF"
+    foreground: "#1B1F24"
+    collapse-below: lg
+    left: []
+    right:
+      - text: About
+        href: about.qmd
+      - text: Interests
+        href: interests.qmd
+      - text: Projects
+        href: projects/index.qmd
+      - text: Publications
+        href: publications/index.qmd
+      - text: Writing
+        href: posts/index.qmd
+      - text: Talks
+        href: talks/index.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Contact
+        href: contact.qmd
+
+  page-footer:
+    left: |
+      © 2026 Muhammad Nur Fahmi
+    right: |
+      [RSS](/posts/index.xml) · [GitHub](https://github.com/mnfahmi29) · Built with [Quarto](https://quarto.org)
+
+format:
+  html:
+    theme:
+      light: [default, styles/site.scss]
+    css: styles/fonts.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-newwindow: false
+    code-copy: false
+    lang: en
+    canonical-url: true
+    title-block-style: default
+    citations-hover: false
+    footnotes-hover: false
+    grid:
+      body-width: 720px
+      sidebar-width: 0px
+      margin-width: 0px
+
+execute:
+  freeze: auto
+
+# Your family name, highlighted in bold in publication author lists.
+pub-highlight: "Fahmi"            # TODO(you)

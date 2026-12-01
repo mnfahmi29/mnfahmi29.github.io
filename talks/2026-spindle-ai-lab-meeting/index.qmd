@@ -1,0 +1,13 @@
+---
+title: "Can a small model read spindle cell tumours?"
+description: "Results from nested cross-validation and knowledge distillation on 96 whole-slide images, and what the errors tell us."
+date: 2026-11-28
+kind: "Research group talk"
+event: "Malueka Research Group meeting"
+location: "Yogyakarta"
+placeholder: true
+---
+
+<!-- TODO(you): EXAMPLE ENTRY. Edit to match a real talk or delete this folder. -->
+
+An internal talk presenting the [Spindle AI](../../projects/spindle-ai/index.qmd) results: a distilled student model that reproduces the teacher's nuclear measurements 139 times faster on a CPU, slide-level AUC around 0.80, and an error analysis showing the model leans on cellularity rather than atypia.

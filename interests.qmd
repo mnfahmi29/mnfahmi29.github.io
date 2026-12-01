@@ -1,0 +1,50 @@
+---
+title: "Clinical & research interests"
+description: "What I work on, the methods I use, and the questions I'd like to explore next, explained for people outside my field."
+---
+
+<!-- TODO(you): reorder or trim. Keep each area to a short paragraph a non-specialist can follow. -->
+
+I'm trained as a general physician. My research sits between clinical medicine, pathology, and data science. Here is what that means in practice.
+
+## Digital pathology
+
+When a tumour is removed, a pathologist examines thin, stained slices of it under a microscope to decide what it is and how aggressive it is. Those glass slides can now be scanned into enormous images, which means computers can measure things the eye can only estimate: how crowded the cells are, how irregular their nuclei look, how they're arranged.
+
+I'm interested in models that make these measurements **transparent** (a pathologist can see *why* a slide scored high) and **cheap enough to run** in hospitals without specialised hardware. My [Spindle AI](projects/spindle-ai/index.qmd) project is an example.
+
+## Neuro-oncology and molecular classification
+
+Brain tumours, gliomas in particular, are now classified by their molecular features as much as by how they look. DNA methylation profiling reads chemical marks on a tumour's DNA that act like a fingerprint of its cell of origin. I work on methylation data and on linking it to slides and clinical outcomes, so that one day a routine slide might tell us something about a tumour's molecular type. See [Glioma AI](projects/glioma-ai/index.qmd).
+
+## Reliable medical reasoning in AI
+
+Large language models now answer health questions for millions of people. I evaluate their answers for factual accuracy, clinical safety, and agreement with medical consensus, and I'm especially interested in the quiet failures: an answer that is mostly right but leaves out the one thing that matters, or one that sounds certain when it shouldn't.
+
+## Clinical data infrastructure
+
+Good research starts with boring, careful data work. I design electronic case report forms (REDCap), write reproducible R pipelines that turn raw entries into analysis-ready tables, and manage bioimage archives (OMERO) so slides, metadata and clinical information stay linked.
+
+## Evidence synthesis
+
+Single studies rarely settle a clinical question. I use meta-analysis (pairwise, network, Bayesian, and diagnostic test accuracy) to combine evidence and to understand where it is genuinely uncertain.
+
+## Methods I use
+
+<ul class="timeline">
+<li><span class="when">Statistics</span><span class="what">Descriptive and regression models, frequentist and Bayesian inference, meta-analysis</span></li>
+<li><span class="when">Machine learning</span><span class="what">scikit-learn, PyTorch; nested cross-validation, knowledge distillation, model evaluation</span></li>
+<li><span class="when">Bioinformatics</span><span class="what">DNA methylation profiling, NGS data, multi-omics analysis</span></li>
+<li><span class="when">Imaging</span><span class="what">Whole-slide image processing, nuclear segmentation and morphometry, OMERO</span></li>
+<li><span class="when">Data</span><span class="what">REDCap, R (tidyverse), Python, SQL, Git, Quarto, Linux</span></li>
+</ul>
+
+## Areas I'd like to explore
+
+<!-- TODO(you): these are suggestions based on your CV; keep the ones that are true -->
+
+- **Multimodal models** that combine slides, molecular data and clinical records, and the question of whether combining them actually adds information.
+- **Evaluating medical AI in Indonesian**, where benchmarks are scarce and health information needs are large.
+- **Pathology AI for district hospitals**: what a useful, safe tool looks like where there is no subspecialist on site.
+
+If you work on any of these and want to talk, [get in touch](contact.qmd).

@@ -1,0 +1,27 @@
+---
+title: "The problem with AI health answers is what they leave out"
+description: "After many hours reviewing AI-generated medical content, I worry less about wrong answers and more about incomplete ones."
+date: 2026-10-20
+categories: [AI, evaluation]
+placeholder: true
+---
+
+<!-- TODO(you): SAMPLE POST. Rewrite in your own words; check your Medcase agreement before naming specifics. -->
+
+Most conversations about AI in medicine focus on *hallucinations*: the model invents a drug interaction or a study that doesn't exist. Those errors are real, and they matter. But after many hours of reviewing AI-generated health content, they're not what worries me most.
+
+What worries me is the answer that is fluent, accurate in every sentence, and missing the one line that matters.
+
+Ask about a headache and get a sensible list of causes and remedies, without the advice to seek urgent care if it's the worst headache of your life or comes with a stiff neck. Ask about a child's fever and get correct dosing information, without saying when a fever in an infant needs a doctor that day. Nothing in those answers is *wrong*. A fact-checking rubric would pass them.
+
+## Why omissions are hard to catch
+
+To spot an omission, a reviewer has to know what *should* have been there. That depends on who is likely asking, what the dangerous possibilities are, and what a careful clinician would never forget to say. It's closer to clinical reasoning than to fact-checking.
+
+## What I'd like to see
+
+- Evaluation rubrics that score **safety-critical omissions** separately from factual errors.
+- Benchmarks built around **red flags**: the "see a doctor now if…" statements clinicians consider non-negotiable.
+- More attention to **calibration**: whether the system's confidence matches the strength of the evidence.
+
+These are the questions I want to keep working on, including for health questions asked in Indonesian.

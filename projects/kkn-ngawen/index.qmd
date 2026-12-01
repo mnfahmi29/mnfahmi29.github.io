@@ -1,0 +1,25 @@
+---
+title: "KKN-PPM UGM Ngawen"
+description: "Leading a student community service unit in Ngawen, Gunungkidul: coordinating community health and empowerment programmes with local residents."
+group: community
+order: 3
+role: "Unit Chief"
+years: "Student Community Service Programme" # TODO(you): add the year
+---
+
+<!-- TODO(you): add the year, the unit's main programmes, and a photo. -->
+
+::: {.facts}
+Role
+: Unit Chief (*kormanit*)
+
+Where
+: Ngawen, Gunungkidul, Yogyakarta
+
+Links
+: [Instagram @kknppmugm.ngawen](https://www.instagram.com/kknppmugm.ngawen/)
+:::
+
+KKN-PPM is UGM's community service and empowerment programme, where students from different faculties live and work in a village for several weeks. As unit chief in Ngawen, Gunungkidul, I coordinated our team and the programmes we ran with residents and local leaders.
+
+It was my clearest lesson that health is mostly made outside clinics: in water, schools, income, and whether people trust the services available to them.

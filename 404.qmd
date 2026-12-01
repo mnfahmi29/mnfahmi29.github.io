@@ -1,0 +1,9 @@
+---
+title: "Page not found"
+description: "This page doesn't exist."
+sitemap: false
+---
+
+The page you're looking for isn't here. It may have moved.
+
+Try the [homepage](/), [projects](/projects/), or [writing](/posts/).

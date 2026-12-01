@@ -1,0 +1,28 @@
+---
+title: "Aksakirana"
+description: "An AI-based screening tool for glaucoma, developed by a student team with a national PKM-KC grant and registered for copyright."
+group: research
+order: 6
+status: "Completed"
+role: "Team member"
+years: "Medical school"
+---
+
+<!-- TODO(you): confirm your role, the year, and team members; add the copyright registration number if you want to. -->
+
+::: {.facts}
+Role
+: Team member <!-- TODO(you) -->
+
+Funding
+: Pekan Kreativitas Mahasiswa – Karsa Cipta (PKM-KC), Kemendikbud
+
+Output
+: Registered copyright (HKI)
+:::
+
+Glaucoma damages the optic nerve slowly and silently; by the time people notice vision loss, much of it is permanent. Screening could catch it earlier, but there are few ophthalmologists outside big cities.
+
+**Aksakirana** was our attempt at an AI-assisted screening tool that analyses retinal fundus images for signs of glaucoma. We built it as a student team with a national PKM-KC grant, and the software was registered for copyright.
+
+Looking back, it taught me two lasting lessons: a model is the easy part, and who uses it, where, and what happens after a positive result matter much more.

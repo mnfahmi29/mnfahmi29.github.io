@@ -1,0 +1,15 @@
+---
+# DAILY NOTE TEMPLATE
+# Copy to  YYYY-MM-DD-short-title.qmd  in this folder. Files starting with "_" are not published.
+title: "What I did / learned today"
+date: 2026-12-01
+description: "One line that will show in the list."
+---
+
+**Goal today:**
+
+**What I ran:** (commit hash, config, data version)
+
+**What happened:**
+
+**What it means / next step:**

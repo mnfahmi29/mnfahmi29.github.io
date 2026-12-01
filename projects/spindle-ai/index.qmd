@@ -1,0 +1,113 @@
+---
+title: "Spindle AI"
+subtitle: "Telling benign from malignant spindle cell tumours with nuclear morphometry, deep features, and a model small enough for a CPU"
+description: "A distilled pathology pipeline that measures cell nuclei on whole-slide images and classifies spindle cell tumours as benign or malignant, about 139 times faster than the original pipeline on a CPU."
+group: research
+order: 1
+featured: true
+status: "Ongoing"
+role: "Lead analyst"
+years: "2026 – "
+image: thumb.png
+date: 2026-11-29
+date-modified: 2026-11-29
+listing:
+  id: lab-notes
+  contents: "notes/*.qmd"
+  sort: "date desc"
+  date-format: "D MMM YYYY"
+  template: ../../_templates/entries-dated.ejs
+---
+
+<!--
+  TODO(you):
+  - Check the role, collaborators and repository link below.
+  - Results are preliminary and unpublished. Make sure your group is happy
+    for them to be public before you push. You can remove the numbers and keep
+    only the description if needed.
+  - The full experiment report contains slide accession numbers, so it is
+    NOT included here. Publish a de-identified version only.
+-->
+
+::: {.facts}
+Role
+: Pipeline design, analysis and reporting <!-- TODO(you) -->
+
+Collaborators
+: Malueka Research Group & Department of Anatomical Pathology, UGM <!-- TODO(you): confirm names -->
+
+Status
+: Preliminary results, November 2026. Not yet peer reviewed.
+
+Code
+: [github.com/mnfahmi29/spindle-ai](https://github.com/mnfahmi29/spindle-ai) <!-- TODO(you): confirm repo URL -->
+
+Lab notes
+: [Running notebook](#lab-notebook) of experiments, below
+:::
+
+## The problem
+
+Spindle cell tumours are a large, mixed family of soft tissue and bone tumours made of long, thin cells. Some are harmless (schwannoma, neurofibroma, leiomyoma); others are sarcomas that need aggressive treatment. Under the microscope they can look surprisingly similar, and the rarer types are hard to diagnose confidently outside specialist centres.
+
+We asked a narrow question: can measurements of cell nuclei taken from a scanned slide separate benign from malignant spindle cell tumours? And can we do it with a model fast enough to run on an ordinary hospital computer?
+
+## What we built
+
+The pipeline has two paths, evaluated on exactly the same data splits:
+
+1. **Teacher.** Tiles from each whole-slide image (448 px at 0.25 µm per pixel) are filtered for tissue quality and sharpness; background and fat are removed. A nuclear segmentation model then measures every nucleus: density, size, shape, chromatin darkness, orientation, spacing, and the proportion of nucleus types.
+2. **Student.** A compact EfficientNet model trained by *knowledge distillation* to imitate the teacher's outputs (nuclei, nucleus types and tissue regions) at a fraction of the cost.
+
+On top of these features we trained four slide-level classifiers: **density** (cellularity only), **morph** (all morphometric features), **deep** (frozen ResNet-50 embeddings), and **fusion** (morph + deep). Each slide's score is aggregated from 300 tiles.
+
+Everything was evaluated with **nested cross-validation** (5 outer × 4 inner folds), so every slide was scored by a model that never saw it during training, and decision thresholds were chosen without looking at test slides.
+
+**Cohort:** 96 slides from 80 patients (42 benign, 54 malignant) across 32 diagnostic categories.
+
+## What we found
+
+![Slide-level AUC with 95% confidence intervals for the teacher and the distilled student. The dashed line is the smallest AUC that is statistically significant in this cohort.](auc.png){fig-alt="Dot-and-whisker chart. Density model AUC about 0.62 for both teacher and student. Morph, deep and fusion models all around 0.79 to 0.81, with overlapping confidence intervals." .bordered}
+
+| Model | AUC (teacher) | 95% CI | AUC (student) | Accuracy (student) |
+|:--|--:|:--|--:|--:|
+| density | 0.623 | 0.51–0.74 | 0.623 | 0.65 |
+| morph | 0.804 | 0.72–0.89 | 0.785 | 0.72 |
+| deep | 0.810 | 0.72–0.89 | 0.810 | 0.76 |
+| fusion | 0.811 | 0.72–0.89 | 0.801 | 0.82 |
+
+: Slide-level performance against the pathology diagnosis (n = 96).
+
+- **Three models reach AUC ≈ 0.80**, with confidence intervals that overlap almost completely. With 96 slides, we can't say any one of them is better.
+- **Cellularity alone is weak** (AUC 0.62, barely above the significance threshold, and below 0.5 in one fold).
+- **The student matches the teacher.** Nuclear density agreement was near-perfect (Spearman ρ 0.998, bias +0.3%), and the downstream non-inferiority test passed.
+- **It is 139× faster on a CPU**: 0.105 vs 14.6 seconds per tile, using less than half the memory. At 300 tiles per slide that's roughly 32 seconds instead of 73 minutes.
+
+## What the model actually learned
+
+The errors were the most interesting part. Benign tumours that were densely cellular, especially cellular schwannomas and benign solitary fibrous tumours, tended to be called malignant. Sarcomas with sparse cells or lots of stroma tended to be called benign.
+
+![Fusion model score against nuclei per tile. Green = benign, red = malignant; filled = correct, open circles = misclassified. (Figure labels are in Indonesian: *jinak* benign, *ganas* malignant, *benar* correct, *salah* wrong.)](error-cellularity.png){fig-alt="Scatter plot of malignancy score against nuclei per tile. Misclassified benign slides cluster at high cellularity; misclassified malignant slides at low cellularity." .bordered}
+
+In other words, the model mostly reads **cellularity and "how un-stroma-like" a region looks**, rather than nuclear atypia itself. These are the same traps that catch human pathologists, which is reassuring in one way and a warning in another. It also means one of the strongest features (the fraction of "connective tissue" nuclei) depends on a nucleus-type classifier trained mostly on epithelial cancers, which still needs validating for spindle cell tumours.
+
+## Limitations
+
+- Small cohort, very uneven across 32 categories; nine categories have a single slide.
+- No external test set yet. Fold-to-fold AUC for fusion ranged from 0.76 to 0.92.
+- Category labels mix WHO family-level and entity-level names and need harmonising.
+- The tissue-region classifier was trained on colorectal tissue, and many slides fall into its "other" class.
+
+## What's next
+
+- External validation on slides from another centre.
+- Pathologist review of the consistently misclassified cases.
+- Features that target nuclear atypia directly, rather than cellularity.
+- A short methods paper. <!-- TODO(you) -->
+
+## Lab notebook {#lab-notebook}
+
+Short, dated notes written as the work happened. They're informal and may be superseded by later results.
+
+::: {#lab-notes}
+:::

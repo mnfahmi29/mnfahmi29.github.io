@@ -1,0 +1,4 @@
+# Defaults for Spindle AI lab notes
+title-block-style: default
+date-format: "D MMMM YYYY"
+categories: ["Spindle AI", "lab notebook"]

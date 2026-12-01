@@ -1,0 +1,15 @@
+---
+title: "Distillation data passes QC, with one caveat"
+date: 2026-11-10
+description: "57,600 tiles, 3.48 million target nuclei. Counts line up; the tissue-region labels need a closer look."
+---
+
+<!-- TODO(you): dates on these notes are illustrative; set them to when you actually did the work. -->
+
+Built the distillation set today: 600 tiles from each of the 96 slides, 57,600 tiles in total, with about 3.48 million target nuclei (≈ 60 per tile).
+
+**Gate 1 (nuclei per tile comparable): pass.** The per-slide median ratio against the teacher's cell patches sits between 0.95 and 1.16. No slide falls outside the 0.25–1.5 warning band, and none has more than 30% empty tiles.
+
+**Gate 2 (region class balance): check.** Several slides are more than 50% "Other". The region classifier uses Kather100k classes, which were built for *colorectal* tissue; anything that isn't background, fat, necrosis, inflammation or stroma falls into "Other". Malignant slides have much more "Other" (41% vs 24%) and less stroma (46% vs 61%). That could be biology (dense tumour doesn't look like stroma) or classifier artefact. Flagged for the pathology team.
+
+Also noting for reproducibility: the dataset manifest has 500 patches per slide, distillation uses 600 tiles, and clinical evaluation uses 300. Need to document how each subset is drawn.

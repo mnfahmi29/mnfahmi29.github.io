@@ -1,0 +1,30 @@
+---
+title: "Gamapath-OMERO"
+description: "Running the group's bioimage archive: digitised pathology slides, organised with metadata so they can be found, shared, and analysed."
+group: research
+order: 4
+status: "Ongoing"
+role: "Repository manager"
+years: "2024 – "
+---
+
+::: {.facts}
+Role
+: Repository manager, bioimage archiving and metadata
+
+Group
+: Malueka Research Group, UGM
+
+Platform
+: [OMERO](https://www.openmicroscopy.org/omero/) (Open Microscopy Environment)
+:::
+
+A scanned pathology slide can be several gigabytes. Hundreds of them, stored in folders with inconsistent names, quickly become unusable. OMERO is an open-source platform for storing, viewing and annotating microscopy images, and I manage our instance, Gamapath-OMERO.
+
+My work covers:
+
+- **Organising the archive**: consistent project and dataset structure, naming, and metadata (diagnosis, stain, scanner, date) so slides can be searched and linked to clinical records.
+- **Bioimage analysis**: running and supporting image analysis directly from the archive.
+- **AI on the archive**: preparing the slide collection for machine learning projects that combine imaging with molecular and clinical data, including [Glioma AI](../glioma-ai/index.qmd).
+
+<!-- TODO(you): add a screenshot of the (de-identified) OMERO web view, or numbers like "n slides archived". -->

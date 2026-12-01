@@ -1,0 +1,21 @@
+---
+title: "CPU benchmark: 139× faster"
+date: 2026-11-25
+description: "From 73 minutes per slide to about 32 seconds, on a CPU with the GPU hidden. And why an off-the-shelf pipeline isn't enough."
+---
+
+Benchmarked 200 tiles (448 px), one at a time, 4 CPU threads, GPU hidden.
+
+| Pipeline | Median s/tile | Parameters | Peak RAM |
+|:--|--:|--:|--:|
+| Teacher | 14.64 | 61.2 M | 3.6 GB |
+| Off-the-shelf "light" | 0.87 | 185.3 M | 2.5 GB |
+| Student | 0.105 | 5.1 M | 1.4 GB |
+
+: Inference time per tile on CPU.
+
+Median teacher/student ratio: **139.4×** (95% CI 137.2–141.0). The threshold was 10×, so all three primary distillation endpoints now pass. At 300 tiles per slide: ~73 min (teacher) vs ~32 s (student), excluding slide reading and aggregation.
+
+Two honest caveats. Part of the teacher's time is engine overhead (zarr I/O), so this is an operational comparison, not a pure architecture one. And watershed post-processing is now 15% of the student's time, so that's the next thing to optimise.
+
+**Do we even need distillation?** The light pipeline (public point detector + MobileNet region classifier) ranks slides by cellularity reasonably (ρ 0.957) but is biased 12% low, has a CI on ΔAUC four times wider, produces only points (so none of the 13 shape and type features the morph model needs), and is 8× *slower* than the student. Distillation earns its place.

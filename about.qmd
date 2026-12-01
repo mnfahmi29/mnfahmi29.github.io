@@ -1,0 +1,56 @@
+---
+title: "About"
+image: assets/images/og-image.png
+description: "How a medical student who liked building things ended up working on clinical data, pathology and medical AI."
+---
+
+<!--
+  TODO(you): This story is drafted from your CV. Read it out loud and change
+  anything that doesn't sound like you. The two yellow boxes are gaps only you
+  can fill; delete the boxes once you've written those parts.
+-->
+
+![](assets/images/portrait-placeholder.svg){.portrait fig-alt="Portrait of Muhammad Nur Fahmi" style="float:right; margin: 0.3rem 0 1rem 1.5rem; width:120px; height:120px;"}
+
+I'm Fahmi, a medical doctor based in Yogyakarta, Indonesia. I work at the point where clinical medicine meets data: building the datasets researchers depend on, analysing them carefully, and asking whether the AI tools now arriving in medicine actually deserve the trust people place in them.
+
+## How I got here
+
+::: {.todo-note}
+**Write this part yourself:** two or three sentences on why you chose medicine. A person, a moment, a place. This is the paragraph visitors remember.
+:::
+
+I studied medicine at Universitas Gadjah Mada (UGM) from 2018. Somewhere in the second year I realised I enjoyed the problems *around* medicine as much as the medicine itself: why some patients were diagnosed late, why a good idea never left the lab, why so much useful data sat in folders nobody could search.
+
+So I started building things. With classmates I worked on Aksakirana, an AI-assisted screening tool for glaucoma, and on an ozone-based disinfection system for health facilities during the first year of COVID-19; both were funded through national student research grants (PKM). For my undergraduate thesis I studied how the severity of pneumonia on chest X-rays, scored with the Brixia system, related to age in COVID-19 patients at Dr. Sardjito Hospital. A related project on deep learning for pneumonia classification was a finalist at INAMSC 2021.
+
+Clinical rotations from 2022 to 2024 pulled me back to patients, which was the point. During that time I also led a community service unit in Gunungkidul, one of the experiences that taught me most about how health actually works outside a teaching hospital.
+
+## On the wards
+
+From late 2024 to late 2025 I worked as a physician at Prambanan Public Hospital and at the Berbah primary health care centre in Sleman: inpatient wards, the emergency department, outpatient clinics, and community programmes. It was a year of acute nights and slow, ordinary prevention work, and it changed the questions I ask as a researcher. A model that looks impressive on a benchmark has to survive a crowded emergency room, an unfamiliar scanner, and a tired clinician at 3 a.m.
+
+## What I work on now
+
+I'm a clinical data manager with the **Malueka Research Group** at UGM, which studies brain tumours. I design electronic case report forms in REDCap, build analysis-ready data pipelines in R, and look after Gamapath-OMERO, the group's archive of digitised pathology slides. I also contribute to bioinformatics work, including DNA methylation profiling of brain tumours, and to AI analysis of the slide archive.
+
+Separately, I evaluate AI-generated medical content for **Medcase Health** on projects for Google Health and YouTube Health. The work is about accuracy, safety, and the harder-to-spot failures: confident hallucinations, harmful omissions, and answers that sound certain when the evidence isn't.
+
+## Questions I keep coming back to
+
+- What does a pathology model actually "see"? In my [spindle cell tumour project](projects/spindle-ai/index.qmd), the model turned out to read cellularity more than nuclear atypia, and it fell into the same diagnostic traps that catch human pathologists.
+- How should a medical AI say "I'm not sure"? And how do we test whether it says so at the right times?
+- What would it take for hospitals in Indonesia to have research-ready data by default, rather than as a heroic one-off effort?
+- When is a small, fast model good enough, and who gets to decide?
+
+## Outside medicine
+
+I've always cared about education outside the classroom. In 2020 I founded [Initiative Indonesia](projects/initiative-indonesia/index.qmd), a student-led movement for youth empowerment and education, and later led human resources for [Sakola Kembara](projects/sakola-kembara/index.qmd), a volunteer education project in West Java.
+
+::: {.todo-note}
+**Add two or three things you do for fun:** books, sport, music, cooking, places you like to go. One sentence each is plenty.
+:::
+
+I speak Indonesian natively and work in English.
+
+If any of this overlaps with what you're doing, I'd like to hear from you. See [contact](contact.qmd).

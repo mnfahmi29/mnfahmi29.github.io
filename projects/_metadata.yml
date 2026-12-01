@@ -1,0 +1,3 @@
+# Defaults for every page inside projects/
+title-block-style: default
+date-format: "D MMMM YYYY"

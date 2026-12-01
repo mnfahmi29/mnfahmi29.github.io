@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="IBM Plex Sans, system-ui, sans-serif" role="img" aria-label="Diagram: three data sources (H&amp;E whole-slide images, DNA methylation, clinical data) linked by patient ID into one integrated glioma dataset, which feeds models and a shared data release.">
+  <rect width="720" height="300" fill="#FFFFFF"/>
+  <g font-size="14" fill="#1B1F24">
+    <rect x="20" y="30" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#C9D6E6"/>
+    <text x="36" y="56" font-weight="600">H&amp;E whole-slide images</text>
+    <text x="36" y="76" font-size="12" fill="#59626E">OMERO archive</text>
+    <rect x="20" y="120" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#C9D6E6"/>
+    <text x="36" y="146" font-weight="600">DNA methylation</text>
+    <text x="36" y="166" font-size="12" fill="#59626E">tumour methylation profiles</text>
+    <rect x="20" y="210" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#C9D6E6"/>
+    <text x="36" y="236" font-weight="600">Clinical &amp; follow-up</text>
+    <text x="36" y="256" font-size="12" fill="#59626E">REDCap eCRF</text>
+    <rect x="290" y="105" width="170" height="90" rx="6" fill="#EEF3F9" stroke="#1C4F8A"/>
+    <text x="306" y="138" font-weight="600">Linked glioma</text>
+    <text x="306" y="158" font-weight="600">dataset</text>
+    <text x="306" y="180" font-size="12" fill="#59626E">pseudonymised IDs</text>
+    <rect x="530" y="60" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#C9D6E6"/>
+    <text x="546" y="86" font-weight="600">Models</text>
+    <text x="546" y="106" font-size="12" fill="#59626E">WSI → molecular class</text>
+    <rect x="530" y="180" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#C9D6E6"/>
+    <text x="546" y="206" font-weight="600">Data descriptor</text>
+    <text x="546" y="226" font-size="12" fill="#59626E">controlled access</text>
+  </g>
+  <g stroke="#1C4F8A" stroke-width="1.5" fill="none">
+    <path d="M220 60 C255 60 255 130 290 135"/><path d="M220 150 L290 150"/><path d="M220 240 C255 240 255 170 290 165"/>
+    <path d="M460 135 C495 135 495 90 530 90"/><path d="M460 165 C495 165 495 210 530 210"/>
+  </g>
+</svg>

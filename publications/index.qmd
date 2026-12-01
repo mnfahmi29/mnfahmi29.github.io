@@ -1,0 +1,13 @@
+---
+title: "Publications"
+description: "Papers, conference contributions, theses, and other research outputs."
+---
+
+<!--
+  This list is generated from publications.bib in this folder.
+  To add a paper, add a BibTeX entry there. Nothing else to edit.
+-->
+
+Newest first. My name is in **bold**. Links go to the DOI, PubMed, or a free PDF where one exists. An up-to-date list is also on [Google Scholar](https://scholar.google.com/citations?user=REPLACE_ME) and [ORCID](https://orcid.org/0000-0000-0000-0000). <!-- TODO(you) -->
+
+{{< publications >}}

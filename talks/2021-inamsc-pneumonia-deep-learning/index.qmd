@@ -1,0 +1,14 @@
+---
+title: "Performance evaluation of deep learning for pneumonia classification using chest X-ray"
+description: "Research paper finalist presentation comparing deep learning models for detecting pneumonia on chest radiographs."
+date: 2021-03-01   # TODO(you): exact date
+kind: "Conference presentation"
+event: "INAMSC 2021"
+location: "Indonesia (online)"   # TODO(you)
+---
+
+Presented as a research paper finalist at the **Indonesia International (Bio)Medical Students' Congress (INAMSC) 2021**.
+
+The study evaluated how well deep learning models classify pneumonia on chest X-rays, and what their reported accuracy does and doesn't tell us about clinical usefulness. See the related [project page](../../projects/chest-xray-pneumonia/index.qmd).
+
+<!-- TODO(you): add slides (slides: slides.pdf in this folder) if you still have them. -->

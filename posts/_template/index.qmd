@@ -1,0 +1,18 @@
+---
+title: "Post title"
+description: "One sentence that appears in the list, in search results and on social previews."
+date: 2027-01-15
+categories: [research]
+draft: true          # remove this line (or set false) to publish
+# image: cover.jpg   # optional, stored in this folder
+---
+
+Write here. Markdown works: **bold**, *italic*, [links](https://example.com), lists, tables, footnotes.[^1]
+
+![A caption for the figure.](figure.png){fig-alt="Describe the image for screen readers"}
+
+[^1]: Like this.
+
+<!-- Ethics reminder for clinical stories: no names, dates, places, rare
+     diagnoses or details that could identify a patient or colleague.
+     Change details or combine cases, and say so. -->

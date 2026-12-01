@@ -1,0 +1,30 @@
+---
+title: "Why I spent a month making a pathology model smaller"
+description: "A model that takes 73 minutes per slide will never be used. Notes on knowledge distillation and what 'good enough' means."
+date: 2026-11-30
+categories: [pathology, machine learning]
+image: ../../projects/spindle-ai/auc.png
+placeholder: true
+---
+
+<!-- TODO(you): SAMPLE POST based on your Spindle AI report. Edit freely. -->
+
+Our original pipeline for analysing spindle cell tumour slides worked. It segmented every nucleus, measured its size, shape and darkness, and fed those measurements into a classifier that separated benign from malignant tumours with an AUC around 0.80.
+
+It also took about **73 minutes per slide** on a normal computer.
+
+No pathology department is going to wait an hour per case for a second opinion, and most hospitals here don't have a GPU in the reporting room. So the useful question wasn't "can we get the AUC higher?" but "can we get the same answer, fast enough to matter?"
+
+## Teaching a small model to copy a big one
+
+*Knowledge distillation* trains a small "student" model to reproduce the outputs of a large "teacher". Ours learned to imitate the teacher's nuclei, nucleus types, and tissue regions. The result: about **32 seconds per slide** on a CPU, 139 times faster, with almost identical measurements (correlation 0.998 for nuclear density) and the same downstream performance.
+
+![Slide-level AUC for teacher and student models.](../../projects/spindle-ai/auc.png){fig-alt="Chart showing teacher and student AUCs nearly identical across four models." .bordered}
+
+## The part I didn't expect
+
+Looking at the errors taught me more than the headline numbers. The model leans heavily on *how crowded the cells are*. It calls dense benign tumours malignant and sparse sarcomas benign. Experienced pathologists will recognise those as classic diagnostic traps.
+
+A faster model doesn't fix that. But a fast model is one you can actually run on hundreds of slides, show to pathologists, and improve. A slow one stays in a folder.
+
+More details are on the [project page](../../projects/spindle-ai/index.qmd).

@@ -1,0 +1,22 @@
+---
+title: "Talks & teaching"
+description: "Conference presentations, lectures, workshops and teaching materials, with slides where I can share them."
+listing:
+  id: talks-list
+  contents: "*/index.qmd"
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  template: ../_templates/entries-dated.ejs
+---
+
+<!--
+  HOW TO ADD A TALK
+  1. Copy talks/_template/ to talks/YYYY-short-name/
+  2. Fill in the fields. Put slides (PDF) in that folder or in files/slides/
+     and set `slides:` to the file name.
+-->
+
+Presentations, lectures and workshops. If you'd like me to speak or teach, [get in touch](../contact.qmd). I'm happy to talk about clinical data, digital pathology, and evaluating medical AI, in English or Indonesian.
+
+::: {#talks-list}
+:::

@@ -1,0 +1,171 @@
+---
+pagetitle: "Muhammad Nur Fahmi, MD"
+description: "Medical doctor working on clinical data, digital pathology and the reliability of AI in medicine. Yogyakarta, Indonesia."
+page-layout: article
+image: assets/images/og-image.png
+title-block-style: none
+listing:
+  - id: featured-projects
+    contents: "projects/*/index.qmd"
+    include:
+      featured: true
+    sort: "order"
+    max-items: 3
+    template: _templates/projects.ejs
+  - id: recent-posts
+    contents: "posts/*/index.qmd"
+    sort: "date desc"
+    max-items: 3
+    date-format: "MMM YYYY"
+    template: _templates/compact.ejs
+  - id: recent-talks
+    contents: "talks/*/index.qmd"
+    sort: "date desc"
+    max-items: 3
+    date-format: "YYYY"
+    template: _templates/compact.ejs
+---
+
+<!--
+  HOMEPAGE
+  This page is an entry point, not a full CV. Each section links to a deeper page.
+  - Text in the intro and "Now" is written by hand (edit freely).
+  - "Selected work", "Writing" and "Talks" fill themselves from the folders.
+  - "Selected publications" comes from publications/publications.bib
+    (entries with  keywords = {selected}).
+-->
+
+::: {.home-intro}
+
+::: {.intro-text}
+# Muhammad Nur Fahmi, MD
+
+<!-- TODO(you): keep this to one or two lines -->
+::: {.role}
+Clinical data manager & researcher, Malueka Research Group, Universitas Gadjah Mada<br>
+Yogyakarta, Indonesia
+:::
+
+::: {.lede}
+I'm a doctor who ended up spending a lot of time with data. I trained at Universitas Gadjah Mada, worked on the wards and in a community health centre outside Yogyakarta, and now split my week between brain tumour research and checking whether AI systems give people safe, honest medical answers.
+
+Most of what I do comes back to one question: when can we trust a number, or a model, enough to act on it at the bedside?
+:::
+
+{{< include /_includes/links-inline.md >}}
+
+:::
+
+::: {.portrait-wrap}
+
+![](assets/images/portrait.jpg){.portrait fig-alt="Portrait of Muhammad Nur Fahmi"}
+:::
+
+:::
+
+::: {.section-row}
+::: {.label}
+Now
+:::
+
+::: {.row-body}
+<!-- TODO(you): update this every few months; it's the part people read first -->
+- Teaching a small model to classify spindle cell tumours from slides on an ordinary CPU ([Spindle AI](projects/spindle-ai/index.qmd)).
+- Assembling a linked glioma dataset (slides, methylation and clinical data) and an EQUITY grant proposal for 2027 ([Glioma AI](projects/glioma-ai/index.qmd)).
+- Reviewing AI-generated health content for clinical accuracy and safety with Medcase.
+
+[Updated December 2026]{.muted .small}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Interests
+:::
+
+::: {.row-body}
+Digital pathology, neuro-oncology, clinical data infrastructure, evidence synthesis, and how medical AI systems reason, fail, and express uncertainty.
+
+[More on what I work on →](interests.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Background
+:::
+
+::: {.row-body}
+<ul class="timeline">
+<li><span class="when">2025 – now</span><span class="what">AI medical content evaluator<span class="where">Medcase Health · Google Health / YouTube Health projects</span></span></li>
+<li><span class="when">2024 – now</span><span class="what">Clinical data manager<span class="where">Malueka Research Group, UGM</span></span></li>
+<li><span class="when">2024 – 2025</span><span class="what">Physician<span class="where">Prambanan Public Hospital & Berbah Primary Health Care</span></span></li>
+<li><span class="when">2018 – 2024</span><span class="what">Medical degree & clinical rotations<span class="where">Faculty of Medicine, Public Health and Nursing, UGM</span></span></li>
+</ul>
+
+[About me →](about.qmd){.more} &nbsp; [CV →](cv.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Selected work
+:::
+
+::: {.row-body}
+::: {#featured-projects}
+:::
+
+[All projects →](projects/index.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Publications
+:::
+
+::: {.row-body}
+{{< publications selected="true" limit="3" >}}
+
+[Full list →](publications/index.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Writing
+:::
+
+::: {.row-body}
+::: {#recent-posts}
+:::
+
+[All notes →](posts/index.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Talks & teaching
+:::
+
+::: {.row-body}
+::: {#recent-talks}
+:::
+
+[All talks →](talks/index.qmd){.more}
+:::
+:::
+
+::: {.section-row}
+::: {.label}
+Contact
+:::
+
+::: {.row-body}
+Email is the best way to reach me: [mnfahmi831@gmail.com](mailto:mnfahmi831@gmail.com). I'm glad to hear from collaborators, students, and conference organisers.
+
+[Other ways to find me →](contact.qmd){.more}
+:::
+:::

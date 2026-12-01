@@ -1,0 +1,25 @@
+---
+title: "What a year on the wards taught a data person"
+description: "Twelve months between a district hospital and a puskesmas, and the four things I now look for in any clinical dataset or model."
+date: 2025-12-14
+categories: [clinical practice, data]
+placeholder: true
+---
+
+<!-- TODO(you): SAMPLE POST written to show the format. Rewrite it in your own words, or delete the folder. -->
+
+I spent the past year working at a district hospital and a primary health care centre in Sleman. Before that, most of my "clinical data" experience was on the other side of the spreadsheet: cleaning variables, chasing missing values, wondering why a field called *diagnosis* contained a phone number.
+
+Working on the wards changed how I see those spreadsheets. Four things in particular.
+
+**1. Every missing value has a story.** A blank blood pressure in triage is rarely random. It usually means the patient was too sick to wait, or too well to bother. Either way, the gap carries information, and imputing it away can erase exactly the signal you care about.
+
+**2. Time stamps lie, politely.** Notes get written at the end of a shift. Results are entered when someone has a free minute. If a model depends on "what was known at 10:00", I now ask who wrote what, when.
+
+**3. The hardest cases are the most poorly recorded.** On a busy night the sickest patients get the most care and the least documentation. Datasets are quietly biased toward the cases that were easy enough to write up properly.
+
+**4. Context travels badly.** A protocol that works in a teaching hospital can fail in a puskesmas with one doctor and no lab after 2 p.m. The same is true for models.
+
+None of this is new to anyone who has worked clinically. But I'm glad I learned it with my own hands before going back to data full time.
+
+*Details here are general on purpose; no patient or case is described.*

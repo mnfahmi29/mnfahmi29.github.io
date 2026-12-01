@@ -1,0 +1,13 @@
+---
+title: "When AI answers health questions: accuracy, omissions and uncertainty"
+description: "A guest lecture for medical students on how to critically evaluate AI-generated medical information."
+date: 2026-10-28
+kind: "Guest lecture"
+event: "Example: medical student lecture series"
+location: "Online"
+placeholder: true
+---
+
+<!-- TODO(you): EXAMPLE ENTRY. Replace with a real lecture or delete. -->
+
+A one-hour lecture for clinical-year medical students: how large language models produce medical answers, the main ways those answers fail, and a practical checklist for evaluating them, with exercises built from realistic (invented) examples.

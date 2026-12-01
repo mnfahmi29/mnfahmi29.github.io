@@ -1,0 +1,25 @@
+---
+title: "Sakola Kembara"
+description: "A student-led education and community development project in Cililin, West Java, where I led volunteer recruitment and human resources."
+group: community
+order: 2
+role: "Head of Human Resources"
+years: "Mar – Dec 2024"
+---
+
+<!-- TODO(you): add a photo and a sentence about what Sakola Kembara's programmes actually look like on the ground. -->
+
+::: {.facts}
+Role
+: Head of Human Resources
+
+Where
+: Cililin, West Bandung, West Java
+
+Links
+: [Instagram @sakolakembara](https://www.instagram.com/sakolakembara/)
+:::
+
+Sakola Kembara is a student-led organisation working on education and community development. I led human resources: recruiting, onboarding and supporting volunteers, building their capacity, and keeping the volunteer structure sustainable from one programme to the next.
+
+Volunteer projects often fail not because the idea is wrong but because people burn out or drift away. Most of my job was making sure that didn't happen.

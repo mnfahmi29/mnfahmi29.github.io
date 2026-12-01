@@ -1,0 +1,80 @@
+---
+title: "Glioma AI"
+subtitle: "A linked dataset of slides, DNA methylation and clinical data for Indonesian glioma patients"
+description: "Building a research-ready glioma dataset that links digitised slides, methylation profiles and clinical follow-up, and the EQUITY grant proposal to fund it in 2027."
+group: research
+order: 2
+featured: true
+status: "Planned 2027"
+role: "Data lead"
+years: "2027"
+image: schematic.svg
+date: 2026-12-01
+---
+
+<!--
+  TODO(you): This page is a skeleton built from your notes ("showcase the
+  dataset and the EQUITY grant submission, 2027 project"). Every number in
+  square brackets is a placeholder. Fill them in, or delete the line, before
+  publishing. Only share cohort details your PI and ethics approval allow.
+-->
+
+::: {.facts}
+Role
+: Data lead: dataset design, curation and analysis plan <!-- TODO(you) -->
+
+Group
+: Malueka Research Group, Universitas Gadjah Mada
+
+Funding
+: EQUITY research funding (LPDP – Kemdiktisaintek), proposal for 2027. *Under preparation.* <!-- TODO(you): exact scheme name -->
+
+Code
+: [github.com/mnfahmi29/glioma-ai](https://github.com/mnfahmi29/glioma-ai) <!-- TODO(you): confirm repo URL -->
+:::
+
+## Why this matters
+
+Gliomas are the most common primary malignant brain tumours. Since the 2021 WHO classification, diagnosing them properly needs molecular information (IDH status, 1p/19q codeletion, and increasingly DNA methylation class) alongside what the pathologist sees on the slide. Many hospitals in Indonesia can't run these tests routinely, so patients are often classified on morphology alone.
+
+There is also very little public data from Southeast Asian patients. Most models for brain tumour pathology are trained on cohorts from North America and Europe, and nobody knows how well they transfer.
+
+## The dataset
+
+The idea is simple: bring together data our group already collects, but which lives in separate systems, and link it carefully at the patient level.
+
+![How the three data sources come together.](schematic.svg){fig-alt="Diagram: H&E whole-slide images from the OMERO archive, DNA methylation profiles, and clinical data from REDCap feed into one linked glioma dataset with pseudonymised IDs, which supports models and a data descriptor."}
+
+| Component | Source | Size |
+|:--|:--|:--|
+| H&E whole-slide images | Gamapath-OMERO archive | [n] slides <!-- TODO(you) --> |
+| DNA methylation profiles | [platform] | [n] tumours <!-- TODO(you) --> |
+| Clinical & follow-up data | REDCap eCRF | [n] patients <!-- TODO(you) --> |
+| Molecular markers | IDH, 1p/19q, [others] | [n] <!-- TODO(you) --> |
+
+: Planned contents (placeholders until the cohort is finalised).
+
+Principles we're building in from the start:
+
+- **Pseudonymised, linked IDs** across all three systems, held separately from identifiers.
+- **Documented provenance** for every slide and sample: scanner, staining batch, date, and processing steps.
+- **A data dictionary and versioned releases**, so analyses can be reproduced exactly.
+- **Controlled access** for sharing, in line with ethics approval and patient consent.
+
+## The grant
+
+We plan to submit a proposal to the EQUITY programme (funded by LPDP and Kemdiktisaintek) for 2027. The proposal has three aims: <!-- TODO(you): edit to match the real proposal -->
+
+1. **Build and describe the dataset**, including a data descriptor paper.
+2. **Test whether routine H&E slides can predict molecular class** in this population, and how well existing models transfer.
+3. **Share it**: a controlled-access release and training for other Indonesian centres on the data workflow.
+
+## Timeline
+
+<ul class="timeline">
+<li><span class="when">Early 2027</span><span class="what">Proposal submission <!-- TODO(you) --></span></li>
+<li><span class="when">2027</span><span class="what">Cohort assembly, linkage and quality control</span></li>
+<li><span class="when">Late 2027</span><span class="what">First models and data descriptor draft</span></li>
+</ul>
+
+If you work on glioma, neuropathology or methylation data in Southeast Asia and would like to collaborate, [get in touch](../../contact.qmd).

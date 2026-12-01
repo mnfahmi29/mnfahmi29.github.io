@@ -1,0 +1,23 @@
+---
+title: "Contact"
+description: "Email and professional profiles."
+---
+
+<!-- TODO(you): fill in ORCID, Google Scholar and the institutional profile; delete rows you don't use. -->
+
+Email is best. I usually reply within a few days.
+
+<ul class="timeline">
+<li><span class="when">Email</span><span class="what"><a href="mailto:mnfahmi831@gmail.com">mnfahmi831@gmail.com</a></span></li>
+<li><span class="when">Institution</span><span class="what"><a href="https://ugm.ac.id/">Malueka Research Group, Universitas Gadjah Mada</a> <!-- TODO(you): link to your profile page --></span></li>
+<li><span class="when">ORCID</span><span class="what"><a href="https://orcid.org/0000-0000-0000-0000">0000-0000-0000-0000</a></span></li>
+<li><span class="when">Google Scholar</span><span class="what"><a href="https://scholar.google.com/citations?user=REPLACE_ME">Muhammad Nur Fahmi</a></span></li>
+<li><span class="when">LinkedIn</span><span class="what"><a href="https://www.linkedin.com/in/mnurfahmi29">mnurfahmi29</a></span></li>
+<li><span class="when">GitHub</span><span class="what"><a href="https://github.com/mnfahmi29">mnfahmi29</a></span></li>
+</ul>
+
+I'm based in Yogyakarta, Indonesia (UTC+7).
+
+**Good reasons to write:** research collaborations on clinical data, digital pathology, neuro-oncology or medical AI evaluation; invitations to speak or teach; questions from students thinking about research.
+
+*I can't give personal medical advice by email. If you have a health concern, please see your own doctor.*

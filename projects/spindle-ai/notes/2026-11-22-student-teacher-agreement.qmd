@@ -1,0 +1,16 @@
+---
+title: "Student vs teacher: which features survive distillation"
+date: 2026-11-22
+description: "Density agreement ρ = 0.998. Circularity and solidity don't reproduce, so they stay out of the clinician report."
+---
+
+Scored every slide with the student from the fold where that slide was held out.
+
+- **Density agreement: pass.** Spearman ρ 0.998 (95% CI 0.99–1.00), Lin's CCC 0.997, Bland–Altman bias +0.3% (limits −5.4% to +6.1%).
+- **Downstream non-inferiority: pass.** ΔAUC for the density model +0.000 (95% CI −0.011 to +0.013), margin −0.1.
+
+Per-feature ICC(2,1): 12 of 14 features are ≥ 0.82. The two that fail are **circularity (0.66)** and **solidity (0.46)**. Both depend on contour details a few pixels wide, so it makes sense they're fragile. Hiding them from the clinician-facing report was the right call. But circularity still appears as a top contributor in about 8.5% of patch explanations, so it should be filtered there too if explanations come from the student.
+
+The biggest density disagreements cluster in synovial sarcoma (3 of the 5 largest), plus the single 20× slide. Worth checking the overlays.
+
+Open question for the team: is −0.1 a sensible non-inferiority margin for a clinical decision? It's generous.
