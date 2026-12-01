@@ -42,12 +42,12 @@ listing:
 
 <!-- TODO(you): keep this to one or two lines -->
 ::: {.role}
-Clinical data manager & researcher, Malueka Research Group, Universitas Gadjah Mada<br>
+Physician, RS Islam Hidayatullah · Clinical data manager, Malueka Research Group, Universitas Gadjah Mada<br>
 Yogyakarta, Indonesia
 :::
 
 ::: {.lede}
-I'm a doctor who ended up spending a lot of time with data. I trained at Universitas Gadjah Mada, worked on the wards and in a community health centre outside Yogyakarta, and now split my week between brain tumour research and checking whether AI systems give people safe, honest medical answers.
+I'm a doctor who ended up spending a lot of time with data. I trained at Universitas Gadjah Mada and work as a physician at a hospital in Yogyakarta. The rest of my week goes to brain tumour research and to checking whether AI systems give people safe, honest medical answers.
 
 Most of what I do comes back to one question: when can we trust a number, or a model, enough to act on it at the bedside?
 :::
@@ -57,7 +57,6 @@ Most of what I do comes back to one question: when can we trust a number, or a m
 :::
 
 ::: {.portrait-wrap}
-
 ![](assets/images/portrait.jpg){.portrait fig-alt="Portrait of Muhammad Nur Fahmi"}
 :::
 
@@ -70,8 +69,9 @@ Now
 
 ::: {.row-body}
 <!-- TODO(you): update this every few months; it's the part people read first -->
-- Teaching a small model to classify spindle cell tumours from slides on an ordinary CPU ([Spindle AI](projects/spindle-ai/index.qmd)).
-- Assembling a linked glioma dataset (slides, methylation and clinical data) and an EQUITY grant proposal for 2027 ([Glioma AI](projects/glioma-ai/index.qmd)).
+- Working in the emergency department, wards, ICU and clinics at Hidayatullah Islamic Hospital, Yogyakarta.
+- Building an interpretable, morphology-based model that tells benign from malignant soft tissue tumours on whole-slide images ([Spindle AI](projects/spindle-ai/index.qmd)).
+- Designing a multimodal glioma pipeline (slides, MRI, molecular and clinical data) and an EQUITY grant proposal for 2027 ([Glioma AI](projects/glioma-ai/index.qmd)).
 - Reviewing AI-generated health content for clinical accuracy and safety with Medcase.
 
 [Updated December 2026]{.muted .small}
@@ -97,6 +97,7 @@ Background
 
 ::: {.row-body}
 <ul class="timeline">
+<li><span class="when">2026 – now</span><span class="what">Physician<span class="where">RS Islam Hidayatullah (Hidayatullah Islamic Hospital), Yogyakarta</span></span></li>
 <li><span class="when">2025 – now</span><span class="what">AI medical content evaluator<span class="where">Medcase Health · Google Health / YouTube Health projects</span></span></li>
 <li><span class="when">2024 – now</span><span class="what">Clinical data manager<span class="where">Malueka Research Group, UGM</span></span></li>
 <li><span class="when">2024 – 2025</span><span class="what">Physician<span class="where">Prambanan Public Hospital & Berbah Primary Health Care</span></span></li>

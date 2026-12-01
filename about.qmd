@@ -10,7 +10,7 @@ description: "How a medical student who liked building things ended up working o
   can fill; delete the boxes once you've written those parts.
 -->
 
-![](assets/images/portrait-placeholder.svg){.portrait fig-alt="Portrait of Muhammad Nur Fahmi" style="float:right; margin: 0.3rem 0 1rem 1.5rem; width:120px; height:120px;"}
+![](assets/images/portrait.jpg){.portrait fig-alt="Portrait of Muhammad Nur Fahmi" style="float:right; margin: 0.3rem 0 1rem 1.5rem; width:120px; height:120px;"}
 
 I'm Fahmi, a medical doctor based in Yogyakarta, Indonesia. I work at the point where clinical medicine meets data: building the datasets researchers depend on, analysing them carefully, and asking whether the AI tools now arriving in medicine actually deserve the trust people place in them.
 
@@ -20,7 +20,7 @@ I'm Fahmi, a medical doctor based in Yogyakarta, Indonesia. I work at the point 
 **Write this part yourself:** two or three sentences on why you chose medicine. A person, a moment, a place. This is the paragraph visitors remember.
 :::
 
-I studied medicine at Universitas Gadjah Mada (UGM) from 2018. Somewhere in the second year I realised I enjoyed the problems *around* medicine as much as the medicine itself: why some patients were diagnosed late, why a good idea never left the lab, why so much useful data sat in folders nobody could search.
+I grew up in Bondowoso, a small town in East Java, and went to school there until 2018. That year I moved to Yogyakarta to study medicine at Universitas Gadjah Mada (UGM). Somewhere in the second year I realised I enjoyed the problems *around* medicine as much as the medicine itself: why some patients were diagnosed late, why a good idea never left the lab, why so much useful data sat in folders nobody could search.
 
 So I started building things. With classmates I worked on Aksakirana, an AI-assisted screening tool for glaucoma, and on an ozone-based disinfection system for health facilities during the first year of COVID-19; both were funded through national student research grants (PKM). For my undergraduate thesis I studied how the severity of pneumonia on chest X-rays, scored with the Brixia system, related to age in COVID-19 patients at Dr. Sardjito Hospital. A related project on deep learning for pneumonia classification was a finalist at INAMSC 2021.
 
@@ -28,11 +28,13 @@ Clinical rotations from 2022 to 2024 pulled me back to patients, which was the p
 
 ## On the wards
 
-From late 2024 to late 2025 I worked as a physician at Prambanan Public Hospital and at the Berbah primary health care centre in Sleman: inpatient wards, the emergency department, outpatient clinics, and community programmes. It was a year of acute nights and slow, ordinary prevention work, and it changed the questions I ask as a researcher. A model that looks impressive on a benchmark has to survive a crowded emergency room, an unfamiliar scanner, and a tired clinician at 3 a.m.
+From late 2024 to late 2025 I worked as a physician at Prambanan Public Hospital and at the Berbah primary health care centre in Sleman: inpatient wards, the emergency department, outpatient clinics, and community programmes. It was a year of acute nights and slow, ordinary prevention work, and it changed the questions I ask as a researcher.
+
+Since March 2026 I've worked at RS Islam Hidayatullah (Hidayatullah Islamic Hospital) in Yogyakarta, covering the emergency department, inpatient wards, the ICU and outpatient clinics. I also lead some of the hospital's social and community health projects. A model that looks impressive on a benchmark has to survive a crowded emergency room, an unfamiliar scanner, and a tired clinician at 3 a.m.
 
 ## What I work on now
 
-I'm a clinical data manager with the **Malueka Research Group** at UGM, which studies brain tumours. I design electronic case report forms in REDCap, build analysis-ready data pipelines in R, and look after Gamapath-OMERO, the group's archive of digitised pathology slides. I also contribute to bioinformatics work, including DNA methylation profiling of brain tumours, and to AI analysis of the slide archive.
+I'm a clinical data manager with the **Malueka Research Group** at UGM, which studies brain tumours. I design electronic case report forms in REDCap, build analysis-ready data pipelines in R, and look after Gamapath-OMERO, the group's archive of digitised pathology slides. I also contribute to bioinformatics work, including DNA methylation profiling of brain tumours, and to AI analysis of the slide archive. In 2026 I contributed to a teaching video series on musculoskeletal tumours, now a registered copyright.
 
 Separately, I evaluate AI-generated medical content for **Medcase Health** on projects for Google Health and YouTube Health. The work is about accuracy, safety, and the harder-to-spot failures: confident hallucinations, harmful omissions, and answers that sound certain when the evidence isn't.
 

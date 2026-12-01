@@ -5,10 +5,10 @@ group: research
 order: 6
 status: "Completed"
 role: "Team member"
-years: "Medical school"
+years: "2021"
 ---
 
-<!-- TODO(you): confirm your role, the year, and team members; add the copyright registration number if you want to. -->
+<!-- TODO(you): confirm your role and team members. -->
 
 ::: {.facts}
 Role
@@ -18,7 +18,7 @@ Funding
 : Pekan Kreativitas Mahasiswa – Karsa Cipta (PKM-KC), Kemendikbud
 
 Output
-: Registered copyright (HKI)
+: Registered copyright (HKI) EC00202147987, 2021
 :::
 
 Glaucoma damages the optic nerve slowly and silently; by the time people notice vision loss, much of it is permanent. Screening could catch it earlier, but there are few ophthalmologists outside big cities.

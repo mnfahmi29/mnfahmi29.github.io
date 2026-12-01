@@ -1,7 +1,7 @@
 ---
 title: "Spindle AI"
-subtitle: "Telling benign from malignant spindle cell tumours with nuclear morphometry, deep features, and a model small enough for a CPU"
-description: "A distilled pathology pipeline that measures cell nuclei on whole-slide images and classifies spindle cell tumours as benign or malignant, about 139 times faster than the original pipeline on a CPU."
+subtitle: "An interpretable, morphology-driven pipeline for telling benign from malignant soft tissue tumours on H&E whole-slide images"
+description: "An interpretable pathology pipeline that measures nuclei and cells the way pathologists do and classifies soft tissue tumours as benign or malignant, with a distilled model about 139 times faster on a CPU."
 group: research
 order: 1
 featured: true
@@ -39,8 +39,14 @@ Collaborators
 Status
 : Preliminary results, November 2026. Not yet peer reviewed.
 
+Also called
+: MSK-AI
+
 Code
-: [github.com/mnfahmi29/spindle-ai](https://github.com/mnfahmi29/spindle-ai) <!-- TODO(you): confirm repo URL -->
+: [github.com/mnfahmi29/msk-ai](https://github.com/mnfahmi29/msk-ai)
+
+Tool
+: [SPARTA](https://sparta.ai.id/), the Spindle-cell Tumor Pathology Assessment Tool (sign-in required; research and education use only)
 
 Lab notes
 : [Running notebook](#lab-notebook) of experiments, below
@@ -51,6 +57,8 @@ Lab notes
 Spindle cell tumours are a large, mixed family of soft tissue and bone tumours made of long, thin cells. Some are harmless (schwannoma, neurofibroma, leiomyoma); others are sarcomas that need aggressive treatment. Under the microscope they can look surprisingly similar, and the rarer types are hard to diagnose confidently outside specialist centres.
 
 We asked a narrow question: can measurements of cell nuclei taken from a scanned slide separate benign from malignant spindle cell tumours? And can we do it with a model fast enough to run on an ordinary hospital computer?
+
+We also wanted the answer to be **interpretable**. Instead of a black box, the pipeline uses nuclear and cell features that match what pathologists look at (size, shape, chromatin, crowding, orientation), grouped into a *morphological dictionary*, so every prediction can be traced back to features a pathologist recognises.
 
 ## What we built
 

@@ -25,7 +25,9 @@ For my undergraduate thesis I looked at whether the severity of lung involvement
 
 *Original title:* Hubungan antara tingkat keparahan tampakan pneumonia pada chest X-ray dan usia pada pasien COVID-19 RSUP Dr. Sardjito ditinjau menggunakan Brixia score.
 
-<!-- TODO(you): add the main finding in one or two sentences, and a link to the repository copy if there is one. -->
+The full thesis is in the [UGM electronic theses repository](https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/1049163).
+
+<!-- TODO(you): add the main finding in one or two sentences. -->
 
 ## Deep learning for pneumonia classification
 

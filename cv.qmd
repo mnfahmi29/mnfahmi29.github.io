@@ -7,17 +7,18 @@ description: "A short version of my background. The full CV is available as a PD
   TODO(you):
   - Replace files/cv.pdf whenever you update your CV (keep the same file name
     so links don't break).
-  - The current PDF includes your phone number. Remove it from the public
+  - The current PDF includes your WhatsApp number. Remove it from the public
     version if you'd rather not publish it.
 -->
 
-[Download full CV (PDF)](files/cv.pdf){.btn .btn-outline-primary .btn-sm} &nbsp; [Last updated January 2026]{.muted .small}
+[Download full CV (PDF)](files/cv.pdf){.btn .btn-outline-primary .btn-sm} &nbsp; [Last updated December 2026]{.muted .small}
 
 Medical doctor focused on biomedical data science and reliable medical reasoning in AI systems, with experience in clinical data management, bioinformatics, epidemiological analysis, bioimage archiving, evidence synthesis, and evaluation of AI/ML systems.
 
 ## Experience
 
 <ul class="timeline">
+<li><span class="when">2026 – now</span><span class="what"><strong>Physician</strong>, RS Islam Hidayatullah (Hidayatullah Islamic Hospital), Yogyakarta<span class="where">Emergency, inpatient ward, intensive care (ICU) and outpatient clinic care; leading hospital-based social and community health projects.</span></span></li>
 <li><span class="when">2025 – now<br>2021</span><span class="what"><strong>Medical evaluator</strong>, Medcase Health (remote)<span class="where">Google Health and YouTube Health projects: evaluating AI-generated medical content for accuracy, clinical safety, hallucination and omission risk; health information quality and provenance review.</span></span></li>
 <li><span class="when">2024 – now</span><span class="what"><strong>Clinical data manager</strong>, Malueka Research Group, Universitas Gadjah Mada<span class="where">Neuro-oncology eCRFs in REDCap and R data pipelines; Gamapath-OMERO bioimage archive; DNA methylation analysis of brain tumours; AI analysis of the slide archive.</span></span></li>
 <li><span class="when">2024 – 2025</span><span class="what"><strong>Physician</strong>, Prambanan Public Hospital & Berbah Primary Health Care, Sleman<span class="where">Inpatient, emergency and outpatient care; preventive medicine and health promotion; epidemiological analysis for population health programmes.</span></span></li>
@@ -27,16 +28,24 @@ Medical doctor focused on biomedical data science and reliable medical reasoning
 
 <ul class="timeline">
 <li><span class="when">2022 – 2024</span><span class="what"><strong>Professional medical degree (clinical rotations)</strong>, Universitas Gadjah Mada<span class="where">GPA 3.71 / 4.00. Unit chief, KKN-PPM community service programme, Gunungkidul.</span></span></li>
-<li><span class="when">2018 – 2022</span><span class="what"><strong>Bachelor of Medicine (S.Ked)</strong>, Universitas Gadjah Mada<span class="where">GPA 3.75 / 4.00. Thesis on chest X-ray pneumonia severity (Brixia score) and age in COVID-19.</span></span></li>
+<li><span class="when">2018 – 2022</span><span class="what"><strong>Bachelor of Medicine (S.Ked)</strong>, Universitas Gadjah Mada<span class="where">GPA 3.75 / 4.00. Thesis on chest X-ray pneumonia severity (Brixia score) and age in COVID-19 (<a href="https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/1049163">repository</a>).</span></span></li>
+<li><span class="when">2006 – 2018</span><span class="what"><strong>School</strong>, Bondowoso, East Java<span class="where">SD Badean 1 · SMP Negeri 1 Bondowoso · SMA Negeri 2 Bondowoso</span></span></li>
 </ul>
 
 ## Awards, grants & scholarships
 
 <ul class="timeline">
 <li><span class="when">2021</span><span class="what">Research paper finalist, INAMSC</span></li>
-<li><span class="when">Undergrad</span><span class="what">PKM national grants: PKM-RE (ozone disinfection for COVID-19 prevention) and PKM-KC (Aksakirana, AI glaucoma tool, registered copyright)</span></li>
+<li><span class="when">Undergrad</span><span class="what">PKM national grants: PKM-RE (ozone disinfection for COVID-19 prevention) and PKM-KC (Aksakirana, AI glaucoma tool)</span></li>
 <li><span class="when">Undergrad</span><span class="what">Best Startup Award, Techstars Startup Weekend UGM (Diety)</span></li>
 <li><span class="when">Undergrad</span><span class="what">Scholarships: Beasiswa Unggulan (Ministry of Education), Beasiswa Aktivis Nusantara (Dompet Dhuafa), Beasiswa Insani (Gema Insani)</span></li>
+</ul>
+
+## Copyrights
+
+<ul class="timeline">
+<li><span class="when">2026</span><span class="what">Video Series Materi Pembelajaran: Muskuloskeletal Tumor <span class="where">Teaching video series on musculoskeletal tumours · EC002026019938</span></span></li>
+<li><span class="when">2021</span><span class="what">Aksakirana: Alat Diagnosis Glaukoma Berbasis Kecerdasan Buatan <span class="where">AI-based glaucoma diagnostic tool · EC00202147987</span></span></li>
 </ul>
 
 ## Leadership & service
@@ -52,18 +61,26 @@ Medical doctor focused on biomedical data science and reliable medical reasoning
 <ul class="timeline">
 <li><span class="when">2025</span><span class="what">Advanced Cardiac Life Support (ACLS)</span></li>
 <li><span class="when">2024</span><span class="what">Good Clinical Practice (GCP); Acute Life-Threatening Events Management (ALTEM)</span></li>
+<li><span class="when">Imaging</span><span class="what">Boston Bioimage Analysis Course (BoBiAC), Harvard Medical School (IAC & CITE), supported by an EMBL i4a training grant · Light Microscopy and Confocal Imaging Workshop, Imaging Southeast Asia (iSEA)</span></li>
 <li><span class="when">Courses</span><span class="what">Bioinformatics (Faculty of Biology, UGM) · Digital Transformation (UGM) · Classical Machine Learning Applications in Medicine (IMERI FK UI) · Associate Data Science (SPADA DIKTI)</span></li>
+</ul>
+
+## Current projects
+
+<ul class="timeline">
+<li><span class="when">Spindle-AI</span><span class="what">Interpretable, morphology-driven pipeline for benign vs malignant soft tissue tumours on H&E whole-slide images. <a href="projects/spindle-ai/index.qmd">Project</a> · <a href="https://github.com/mnfahmi29/msk-ai">Code</a> · <a href="https://sparta.ai.id/">SPARTA</a></span></li>
+<li><span class="when">Glioma-AI</span><span class="what">Multimodal pipeline combining whole-slide images with clinical, radiological and molecular data for subtyping, WHO grading, IDH1 prediction and survival modelling. <a href="projects/glioma-ai/index.qmd">Project</a> · <a href="https://github.com/mnfahmi29/glioma-ai">Code</a></span></li>
 </ul>
 
 ## Skills
 
 <ul class="timeline">
-<li><span class="when">Programming</span><span class="what">R (tidyverse, ggplot2, meta-analysis), Python (NumPy, pandas, scikit-learn, PyTorch), SQL</span></li>
+<li><span class="when">Programming</span><span class="what">R (tidyverse, ggplot2, reproducible workflows, meta-analysis), Python (NumPy, pandas, Matplotlib, scikit-learn, PyTorch)</span></li>
 <li><span class="when">Clinical data</span><span class="what">REDCap eCRF design, data management, exploratory analysis</span></li>
-<li><span class="when">Biomedical</span><span class="what">DNA methylation, NGS, multi-omics, bioimage archiving and analysis</span></li>
+<li><span class="when">Biomedical</span><span class="what">DNA methylation, NGS, multi-omics, bioimage archiving and analysis; NLP / LLMs (early stage)</span></li>
 <li><span class="when">Statistics</span><span class="what">Regression, frequentist and Bayesian inference; pairwise, network, Bayesian and DTA meta-analysis</span></li>
-<li><span class="when">Tools</span><span class="what">Git, Quarto, Conda, RStudio, VS Code, Linux</span></li>
-<li><span class="when">Languages</span><span class="what">Indonesian (native), English (professional; IELTS 6.0)</span></li>
+<li><span class="when">Tools</span><span class="what">Git, Quarto, Conda, RStudio, VS Code</span></li>
+<li><span class="when">Languages</span><span class="what">Indonesian (native), English (professional working proficiency; IELTS 7.0, 2026)</span></li>
 </ul>
 
 See also: [publications](publications/index.qmd) · [talks](talks/index.qmd) · [projects](projects/index.qmd)

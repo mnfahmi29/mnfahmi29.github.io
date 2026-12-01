@@ -35,8 +35,9 @@ Single studies rarely settle a clinical question. I use meta-analysis (pairwise,
 <li><span class="when">Statistics</span><span class="what">Descriptive and regression models, frequentist and Bayesian inference, meta-analysis</span></li>
 <li><span class="when">Machine learning</span><span class="what">scikit-learn, PyTorch; nested cross-validation, knowledge distillation, model evaluation</span></li>
 <li><span class="when">Bioinformatics</span><span class="what">DNA methylation profiling, NGS data, multi-omics analysis</span></li>
+<li><span class="when">Training</span><span class="what">Trained at the Boston Bioimage Analysis Course (Harvard Medical School) and the iSEA light microscopy and confocal imaging workshop</span></li>
 <li><span class="when">Imaging</span><span class="what">Whole-slide image processing, nuclear segmentation and morphometry, OMERO</span></li>
-<li><span class="when">Data</span><span class="what">REDCap, R (tidyverse), Python, SQL, Git, Quarto, Linux</span></li>
+<li><span class="when">Data</span><span class="what">REDCap, R (tidyverse), Python, Git, Quarto</span></li>
 </ul>
 
 ## Areas I'd like to explore
@@ -44,7 +45,19 @@ Single studies rarely settle a clinical question. I use meta-analysis (pairwise,
 <!-- TODO(you): these are suggestions based on your CV; keep the ones that are true -->
 
 - **Multimodal models** that combine slides, molecular data and clinical records, and the question of whether combining them actually adds information.
+- **Language models in medicine**, which I'm just starting to build with, beginning with a small [medical chatbot](https://github.com/mnfahmi29/medical-chatbot).
 - **Evaluating medical AI in Indonesian**, where benchmarks are scarce and health information needs are large.
 - **Pathology AI for district hospitals**: what a useful, safe tool looks like where there is no subspecialist on site.
+
+## Code
+
+Most of my analysis code is public on [GitHub](https://github.com/mnfahmi29). A few repositories that show how I work:
+
+- [redcap-malueka](https://github.com/mnfahmi29/redcap-malueka): eCRF design and REDCap data pipelines
+- [biostat-crf](https://github.com/mnfahmi29/biostat-crf): statistics for case report form data
+- [exploratory-analysis](https://github.com/mnfahmi29/exploratory-analysis): exploratory analysis of clinical databases
+- [dna-methylation](https://github.com/mnfahmi29/dna-methylation) and [next-gen-seq](https://github.com/mnfahmi29/next-gen-seq): bioinformatics workflows
+- [bioimage-segmentation](https://github.com/mnfahmi29/bioimage-segmentation): segmentation for bioimage analysis
+- [radiogenomics](https://github.com/mnfahmi29/radiogenomics): linking imaging and genomic data
 
 If you work on any of these and want to talk, [get in touch](contact.qmd).

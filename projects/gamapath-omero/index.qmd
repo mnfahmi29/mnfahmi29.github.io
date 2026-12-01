@@ -17,11 +17,17 @@ Group
 
 Platform
 : [OMERO](https://www.openmicroscopy.org/omero/) (Open Microscopy Environment)
+
+Archive
+: [ugm.openmicroscopy.org](https://ugm.openmicroscopy.org/webclient/login/) (sign-in required)
+
+Code
+: [bioimage-segmentation](https://github.com/mnfahmi29/bioimage-segmentation)
 :::
 
 A scanned pathology slide can be several gigabytes. Hundreds of them, stored in folders with inconsistent names, quickly become unusable. OMERO is an open-source platform for storing, viewing and annotating microscopy images, and I manage our instance, Gamapath-OMERO.
 
-My work covers:
+The archive holds slides from Dr. Sardjito General Hospital. My work covers:
 
 - **Organising the archive**: consistent project and dataset structure, naming, and metadata (diagnosis, stain, scanner, date) so slides can be searched and linked to clinical records.
 - **Bioimage analysis**: running and supporting image analysis directly from the archive.

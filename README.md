@@ -165,16 +165,17 @@ On the rendered site, example entries carry a small **Example — replace** tag,
 
 Checklist:
 
-- [ ] **Portrait**: add `assets/images/portrait.jpg` (square, ~600×600) and change `portrait-placeholder.svg` to `portrait.jpg` in `index.qmd` and `about.qmd`
+- [x] **Portrait**: `assets/images/portrait.jpg`. To change it, replace that file with another square photo (~600×600) of the same name
 - [ ] **About page**: why you chose medicine; interests outside medicine (yellow boxes)
 - [ ] **Affiliation/role line** on the homepage
 - [ ] **ORCID, Google Scholar, institutional profile**: `_includes/links-inline.md`, `contact.qmd`, `publications/index.qmd`
 - [ ] **Publications**: delete the two `placeholder = {true}` examples; check author lists
 - [ ] **Talks**: three entries marked `placeholder: true` are examples
 - [ ] **Posts**: the three posts are samples. Rewrite them in your own words or delete them.
-- [ ] **Project details**: roles, collaborators, repository URLs (`spindle-ai`, `glioma-ai`), years, Glioma AI cohort numbers
+- [ ] **Project details**: roles, collaborators, years, Glioma AI cohort numbers (repository links come from your CV)
 - [ ] **Spindle AI**: results are unpublished. Confirm with your group that they can be public. Lab note dates are illustrative.
-- [ ] **CV PDF**: it contains your phone number. Remove it from the public copy if you prefer.
+- [ ] **CV PDF**: it contains your WhatsApp number. Remove it from the public copy if you prefer.
+- [ ] **Teaching video series**: add the real date, a link if public, and co-authors (`talks/2026-msk-tumour-video-series/`)
 - [ ] **Community projects**: add a photo each (with permission from the people in it)
 
 ---

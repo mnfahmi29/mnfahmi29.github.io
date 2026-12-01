@@ -1,0 +1,12 @@
+---
+title: "Musculoskeletal tumours: a teaching video series"
+description: "A series of short teaching videos on musculoskeletal tumours, registered as copyright (EC002026019938)."
+date: 2026-06-01   # TODO(you): set the real date
+kind: "Teaching material"
+event: "Video series"
+location: "Online"
+---
+
+<!-- TODO(you): add who the series is for, how many videos, where to watch them, and co-authors. Add `video: <link>` above if it is public. -->
+
+*Video Series Materi Pembelajaran: Muskuloskeletal Tumor* is a set of teaching videos on musculoskeletal tumours, written in Indonesian. It was registered as copyright in 2026 (EC002026019938).

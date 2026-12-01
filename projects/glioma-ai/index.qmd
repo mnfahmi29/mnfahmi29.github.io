@@ -1,11 +1,11 @@
 ---
 title: "Glioma AI"
-subtitle: "A linked dataset of slides, DNA methylation and clinical data for Indonesian glioma patients"
-description: "Building a research-ready glioma dataset that links digitised slides, methylation profiles and clinical follow-up, and the EQUITY grant proposal to fund it in 2027."
+subtitle: "A multimodal pipeline combining whole-slide images with clinical, radiological and molecular data for Indonesian glioma patients"
+description: "A multimodal AI pipeline for glioma subtyping, WHO grading, IDH1 mutation prediction and survival modelling, built on the GamaPath-OMERO archive, and the EQUITY grant proposal to fund it in 2027."
 group: research
 order: 2
 featured: true
-status: "Planned 2027"
+status: "In development · 2027"
 role: "Data lead"
 years: "2027"
 image: schematic.svg
@@ -13,10 +13,9 @@ date: 2026-12-01
 ---
 
 <!--
-  TODO(you): This page is a skeleton built from your notes ("showcase the
-  dataset and the EQUITY grant submission, 2027 project"). Every number in
-  square brackets is a placeholder. Fill them in, or delete the line, before
-  publishing. Only share cohort details your PI and ethics approval allow.
+  TODO(you): Every number in square brackets is a placeholder. Fill them in,
+  or delete the line, before publishing. Only share cohort details your PI
+  and ethics approval allow.
 -->
 
 ::: {.facts}
@@ -29,8 +28,11 @@ Group
 Funding
 : EQUITY research funding (LPDP – Kemdiktisaintek), proposal for 2027. *Under preparation.* <!-- TODO(you): exact scheme name -->
 
+Data
+: GamaPath-OMERO archive, Dr. Sardjito General Hospital
+
 Code
-: [github.com/mnfahmi29/glioma-ai](https://github.com/mnfahmi29/glioma-ai) <!-- TODO(you): confirm repo URL -->
+: [github.com/mnfahmi29/glioma-ai](https://github.com/mnfahmi29/glioma-ai) · related: [radiogenomics](https://github.com/mnfahmi29/radiogenomics), [dna-methylation](https://github.com/mnfahmi29/dna-methylation)
 :::
 
 ## Why this matters
@@ -39,15 +41,25 @@ Gliomas are the most common primary malignant brain tumours. Since the 2021 WHO 
 
 There is also very little public data from Southeast Asian patients. Most models for brain tumour pathology are trained on cohorts from North America and Europe, and nobody knows how well they transfer.
 
+## The pipeline
+
+The idea is to bring together data our group already collects, but which lives in separate systems, link it carefully at the patient level, and ask what each kind of data adds.
+
+![Four data sources, linked by patient, feeding four clinical tasks.](schematic.svg){fig-alt="Diagram: whole-slide images, MRI, molecular data and clinical data feed a linked multimodal glioma dataset, which supports four tasks: subtyping, WHO grading, IDH1 mutation prediction and survival modelling."}
+
+The pipeline covers four tasks:
+
+1. **Subtyping**: which kind of glioma is this?
+2. **WHO grading**: how aggressive is it, following the 2021 WHO classification?
+3. **IDH1 mutation prediction**: can routine slides and MRI predict a key molecular marker when testing isn't available?
+4. **Survival modelling**: which combination of features best predicts outcome?
+
 ## The dataset
-
-The idea is simple: bring together data our group already collects, but which lives in separate systems, and link it carefully at the patient level.
-
-![How the three data sources come together.](schematic.svg){fig-alt="Diagram: H&E whole-slide images from the OMERO archive, DNA methylation profiles, and clinical data from REDCap feed into one linked glioma dataset with pseudonymised IDs, which supports models and a data descriptor."}
 
 | Component | Source | Size |
 |:--|:--|:--|
-| H&E whole-slide images | Gamapath-OMERO archive | [n] slides <!-- TODO(you) --> |
+| H&E whole-slide images | GamaPath-OMERO archive | [n] slides <!-- TODO(you) --> |
+| MRI | Radiology archive | [n] studies <!-- TODO(you) --> |
 | DNA methylation profiles | [platform] | [n] tumours <!-- TODO(you) --> |
 | Clinical & follow-up data | REDCap eCRF | [n] patients <!-- TODO(you) --> |
 | Molecular markers | IDH, 1p/19q, [others] | [n] <!-- TODO(you) --> |
@@ -56,7 +68,7 @@ The idea is simple: bring together data our group already collects, but which li
 
 Principles we're building in from the start:
 
-- **Pseudonymised, linked IDs** across all three systems, held separately from identifiers.
+- **Pseudonymised, linked IDs** across all data sources, held separately from identifiers.
 - **Documented provenance** for every slide and sample: scanner, staining batch, date, and processing steps.
 - **A data dictionary and versioned releases**, so analyses can be reproduced exactly.
 - **Controlled access** for sharing, in line with ethics approval and patient consent.
@@ -65,8 +77,8 @@ Principles we're building in from the start:
 
 We plan to submit a proposal to the EQUITY programme (funded by LPDP and Kemdiktisaintek) for 2027. The proposal has three aims: <!-- TODO(you): edit to match the real proposal -->
 
-1. **Build and describe the dataset**, including a data descriptor paper.
-2. **Test whether routine H&E slides can predict molecular class** in this population, and how well existing models transfer.
+1. **Build and describe the multimodal dataset**, including a data descriptor paper.
+2. **Develop and validate the models** for subtyping, grading, IDH1 prediction and survival, and test how well existing models transfer to this population.
 3. **Share it**: a controlled-access release and training for other Indonesian centres on the data workflow.
 
 ## Timeline
